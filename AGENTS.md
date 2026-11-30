@@ -14,4 +14,5 @@ These are my home grown interlinked set of atomic notes.
 - Link sources inline on the claim text or verbatim quotes (`[claim](url)`)
 - Write concise, specific, active, plain sentences
 - If you notice duplication, messy concepts, lack of links, raise it up to the user
+- By default, don't change existing bullet points, add new phrases, sub bullets, or inline links
 - Use gitmoji commit messages, such as `📝 Add ...`, `🔗 Fix links`, or `🗑️ Remove ...`.
