@@ -126,6 +126,7 @@
 - [Mantic](https://mantic.com/)
 - [Talk To The City](https://talktothe.city/)
 - [Harmonica](https://harmonica.chat/)
+- [Habermas Machine](https://habermasmachine.ai/)
 - [Broad Listening](https://www.broadlistening.org/)
 - [Argdown](https://argdown.org/) and [Argumentree](https://www.argumentree.com/)
 - [Decidim](https://decidim.org/)
