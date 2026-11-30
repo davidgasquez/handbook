@@ -28,6 +28,7 @@
 - Prefer delayed gratification, making short-term sacrifices to get long-term benefits.
 - Don't be a whatever person. Don't be afraid to [[Making Decisions|make decisions]] and actively take them! All decision-making — even if small ones — can be good practice for the bigger ones you'll face.
   - Be the friend who makes a decisive call when everyone else is waffling about what to eat.
+- Treat other people in ways that would make your life and the world better if everyone treated each other in that way.
 - Don't judge. Reality is neutral. To a tree, there's no concept of right or wrong or good or bad. You're born, you have a whole set of sensory experiences... and then you die. How you choose to interpret that is up to you. And you do have that choice. Why are you taking something so seriously?
   - One person's morally disgusting behavior is another person's perfectly normal lifestyle. Most of the time you can't decide what is wrong or good because you have very limited experiences.
 - Be aware of your internal state. Making this more visible makes a better [[Feedback Loops|feedback loop]]. Ask yourself, as many times as possible every day, "Am I conscious now?". Our internal state shapes how we experience the external state.
