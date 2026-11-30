@@ -8,6 +8,7 @@ Whether it comes naturally or is the result of a concerted effort and process, e
 - Clear Ownership.
 - [[Coordination]].
 - High shipping velocity.
+- Room to adapt through [[Slack|uncommitted capacity]].
 
 The goal of planning is to get to a unified and realistic plan for what the system is collectively working towards over a given [[Time|time]] horizon. It is not a one-time event, but a continuous [[Processes|process]] that happens at different levels of granularity.
 
