@@ -32,6 +32,7 @@
 - Use deterministic tools whenever you can. Linters, type checkers, auto-formatters, commit hooks, ...
 - Use [[Programming|quiet-success, loud-failure conventions]] for tool feedback.
 - Build "partial autonomy" products where humans stay in the loop to verify output, rather than fully autonomous agents.
+  - [Match human review to the stakes](https://www.slopmanifesto.com/). Spot-check low-risk changes and review the decisions and failure modes with the biggest consequences.
   - [Give humans a focused inbox of approvals and questions](https://x.com/john_ssuh/status/2124336124172935336) instead of making them read agent conversations. Add views for reviewing intermediate work that needs a human decision.
   - [Your job is to design environments where iteration converges toward correctness instead of drifting toward plausible nonsense](https://nonstructured.com/zen-of-ai-coding/).
 - Tools come in three flavors: context retrieval (finding information), feedback loops (verifying actions), and planning (structuring work over longer horizons).
