@@ -10,6 +10,12 @@ These notes are based on [*How to Be Perfect*](https://www.simonandschuster.com/
 - Use [[Values|moral opportunity cost]] to resist complacency without requiring every unit of time or money to maximize welfare.
 - Moral exhaustion and honest mistakes are inevitable. Self-forgiveness sustains effort, but it should not disguise apathy, repeated selfishness, or preventable harm.
 - Own each mistake on its own merits. Criticize the specific conduct rather than turning wrongdoing into an identity. Keep the account concrete, but an apology is not a way to manage your image or demand forgiveness.
+- In conflicts [treat civility and honest inquiry as shared infrastructure](https://www.lesswrong.com/posts/rkpDX7j7va6c8Q7cZ/in-favor-of-niceness-community-and-civilization) and [ask what happens when every faction follows the same strategy](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html).
+  - Favor broad, legitimate coordination, stronger shared defenses, and enforceable limits on concentrated power.
+- You have to draw lines somewhere. Categorical taboos are much more stable than threshold taboos, so it's better to define the line by category than by some standard of "you can only do things whose harm is less than X". In an interconnected world, every action is at least somewhat contributing to or detracting from everything, and at some point we can only stay sane by drawing a line and tolerating things on one side of the line.
+- [Civility lets people cooperate through serious disagreement](https://www.lesswrong.com/posts/rkpDX7j7va6c8Q7cZ/in-favor-of-niceness-community-and-civilization). [Tolerance is hardest with the people we actually resent](https://www.lesswrong.com/posts/GLMFmFvXGyAcG25ni/i-can-tolerate-anything-except-the-outgroup).
+- [Coordinate sanctions through known rules](https://slatestarcodex.com/2016/05/02/be-nice-at-least-until-you-can-coordinate-meanness/).
+- Small groups can run their own affairs under rules that let others do the same. Decisions that impose risks on outsiders need broader accountability. Who is *we* in the statement, in the room, in the rules, and in the distribution of benefits? Who bears the risk without a voice?
 
 ## Moral Lenses
 
@@ -29,4 +35,4 @@ For a difficult choice, ask:
 4. Does it treat people as ends rather than tools for convenience, status, or gain?
 5. What character does the choice express, and does it fit the person you are trying to become?
 
-For collective choices, inspect [[Incentives]], externalities, and feedback within [[Systems]], then ask whether [[Governance|governance]] rules would be fair from any position. Refusing to choose is still a choice; use the lenses to clarify responsibility, not to escape it.
+For collective choices, inspect [[Incentives]], externalities, and feedback within [[Systems]], then ask whether [[Governance|governance]] rules would be fair from any position. Refusing to choose is still a choice! Use the lenses to clarify responsibility, not to escape it.
