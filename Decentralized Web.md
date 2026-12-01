@@ -25,7 +25,7 @@
   - [Imgur](https://www.pinata.cloud/)
   - [Netlify](https://web.archive.org/web/20250105132652/https://fleek.co/)
   - [Firebase](https://textile.io)
-  - [Dropbox](https://www.sliksafe.com/). [Another](https://files.chainsafe.io/)
+  - Historical Dropbox alternatives are [Slik Safe](https://web.archive.org/web/20260812204903/https://www.sliksafe.com/) and [ChainSafe Files](https://blog.chainsafe.io/introducing-chainsafe-files/) (discontinued).
   - [Publishing](https://docs.distributed.press/)
   - [Git](https://radicle.xyz/)
 
@@ -58,7 +58,7 @@ There is an emerging landscape of [Data and Blockchain](https://web.archive.org/
 - [Coherent](https://web.archive.org/web/20250312045544/https://coherent.xyz/)
 - [Covalent](https://www.covalenthq.com/) ([GitHub](https://github.com/covalenthq))
 - [Nansen](https://www.nansen.ai/)
-- [Footprint](https://www.footprint.network/) ([GitHub](https://github.com/footprintanalytics))
+- [Footprint](https://docs.footprint.network/docs/get-started) ([GitHub](https://github.com/footprintanalytics))
 - [Blockchair](https://web.archive.org/web/20240228210324/https://blockchair.com/dumps)
 - [Sentio](https://www.sentio.xyz/) ([GitHub](https://github.com/sentioxyz))
 - [GeniiData](https://geniidata.com/)
