@@ -100,6 +100,7 @@
   - Permissionless, open APIs and protocols allow multiple apps to interoperate without centralized lock-in.
   - Open source protocols and applications enable full-fidelity exit through forks and reconstructions.
 - Explore the [design patterns](https://decentpatterns.com/library/) that are generalizable to protocols, applications, and the user interfaces of decentralized applications and help people build better systems.
+- Anything where we have some notion of equality delivered through a centralized institution distributes access but not power, [and the former without the latter is fundamentally unstable](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html).
 
 ## Types of Decentralization
 
