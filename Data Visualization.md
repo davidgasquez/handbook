@@ -21,7 +21,7 @@ Charts can be more memorable, shareable, and quickly understood than written exp
 - Use small multiples when too many lines overlap. Splitting into panels makes individual trends easier to follow, though it trades off direct comparison between entities.
 - Sort categories logically (inherent order) or alphabetically (easier to skim).
 - [Data looks better naked](https://www.darkhorseanalytics.com/blog/data-looks-better-naked).
-  - Reduce non-data-ink as much as possible without losing communicative power.
+	- Reduce non-data-ink as much as possible without losing communicative power.
 - Don't include more precision than needed.
 - Format axis labels to match the figures being measured (e.g., currency for dollars).
 - Look at axis label spacing and increase intervals if crowded.
@@ -36,8 +36,8 @@ Charts can be more memorable, shareable, and quickly understood than written exp
 
 - Start your y-axis at zero (assuming no negative values).
 - Avoid deceptive scale tricks.
-  - Leave breathing room on axes instead of extreme zoom.
-  - The lowest point shouldn't appear to be the lowest possible value.
+	- Leave breathing room on axes instead of extreme zoom.
+	- The lowest point shouldn't appear to be the lowest possible value.
 - Pair relative effects with absolute numbers (or prediction intervals instead of confidence intervals) to show real-world risk.
 
 ## Context
@@ -87,5 +87,5 @@ Ask yourself when creating a visualization:
 - [Guides for Visualizing Reality](https://flowingdata.com/2020/06/01/guides-for-visualizing-reality/)
 - [Datawrapper's Do's and Don'ts](https://www.datawrapper.de/blog/category/datavis-dos-and-donts)
 - [Data to Viz caveats](https://www.data-to-viz.com/caveats.html): illustrated chart pitfalls and fixes ([website source](https://github.com/holtzy/data_to_viz))
-  - [Flashcard source](https://github.com/holtzy/dataviz-caveat-flashcards) available as [Markdown](https://github.com/holtzy/dataviz-caveat-flashcards/blob/main/caveats.md) and [JSON](https://raw.githubusercontent.com/holtzy/dataviz-caveat-flashcards/main/caveats.json)
+	- [Flashcard source](https://github.com/holtzy/dataviz-caveat-flashcards) available as [Markdown](https://github.com/holtzy/dataviz-caveat-flashcards/blob/main/caveats.md) and [JSON](https://raw.githubusercontent.com/holtzy/dataviz-caveat-flashcards/main/caveats.json)
 - [The Science of Visual Data Communication: What Works](https://journals.sagepub.com/doi/10.1177/15291006211051956)

@@ -20,13 +20,13 @@ Use this form for data requests. For executive decisions, fill it before plannin
 
 - **Request Description**
 - What is the real problem you're trying to solve?
-  - Frame the (initially vague) data questions this way: [How does _lever_ impact _KPI_?](https://web.archive.org/web/20220810142837/https://www.narrator.ai/blog/how-i-frame-data-questions-to-make-analyses-more-useful/)
+	- Frame the (initially vague) data questions this way: [How does _lever_ impact _KPI_?](https://web.archive.org/web/20220810142837/https://www.narrator.ai/blog/how-i-frame-data-questions-to-make-analyses-more-useful/)
 - What is the business question you're trying to answer?
 - [What are we trying to improve](https://twitter.com/ergestx/status/1758538405695086829)?
 - Whose outcome are we trying to change, from what baseline, and why now?
 - Which stats will this change or which action will be taken based on this data and by whom?
-  - How can we measure our progress/success for each step?
-  - What happens if we don't hit the target?
+	- How can we measure our progress/success for each step?
+	- What happens if we don't hit the target?
 - What exact decision are we making, and who personally owns it?
 - What decision will you make or action will you take with this data?
 - What action will we take for each possible result, including an uncertain result?
@@ -36,13 +36,13 @@ Use this form for data requests. For executive decisions, fill it before plannin
 - Do you know where the related data is?
 - What [[Time|time]] period do you care about?
 - Can this analysis be done in our current BI tools?
-  - If yes, do you have a starting link?
-  - If no, can [[Reverse ETL]] help?
+	- If yes, do you have a starting link?
+	- If no, can [[Reverse ETL]] help?
 - What kind of deliverable would be most helpful for your request?
 - Will you need this data again in the future?
 - Which is more important?
-  - Getting the answer quickly
-  - Getting an accurate answer
+	- Getting the answer quickly
+	- Getting an accurate answer
 - Who will see this deliverable?
 - How will this deliver business value within 90 days?
 - Any gotchas we should know about?
@@ -55,9 +55,9 @@ Use this form for data requests. For executive decisions, fill it before plannin
 
 - Beware of the question "Why did metric X go down last week?" It's frustrating to not know. But the reality is that there's often random spikes of usage, seasonality, and other external factors. If you chase every dip, you'll make up narratives that aren't true.
 - [You'll find 95% of metrics fall into "business as usual"](https://twitter.com/teej_m/status/1293637500703924225) and don't need to be discussed. When you report the weekly metrics, split into:
-  1. Notable trends.
-  2. Watching close.
-  3. Business as usual.
+	1. Notable trends.
+	2. Watching close.
+	3. Business as usual.
 - Make people talk and explore their [[Metrics|metrics]].
 
 ## Data Platform UX Survey
@@ -72,8 +72,8 @@ We need to know what works, what doesn't and what people are using.
 - Is it difficult to find the data you want?
 - Are there any known issues or limitations with the current set of tools or datasets?
 - Do you trust the metrics/calculations presented?
-  - Which ones do you trust?
-  - Which ones do you not trust?
+	- Which ones do you trust?
+	- Which ones do you not trust?
 - Do you ever get confused about what a metric or data point represents?
 - Do you know where to go for help with data questions?
 - Do you feel like our data approach hinders your job performance?

@@ -10,6 +10,6 @@
 - LLMs are a lot better at fill in the blanks (the micro) than grand strategy (the macro).
 - Model behaviour is not deterministic, intuition for one model doesn't transfer to other models, even within the same family or reasoning level, intuitions for one coding harness does not transfer to other harnesses, and so on.
 - [Don't fight the weights](https://www.dbreunig.com/2025/11/11/don-t-fight-the-weights.html). Models are tuned to the tools in their training harness. Prefer tool shapes they already expect.
-  - Repetition and ALL CAPS in a prompt usually mean you're fighting the weights. Change the setup instead of shouting.
+	- Repetition and ALL CAPS in a prompt usually mean you're fighting the weights. Change the setup instead of shouting.
 - Understand [benchmarking](https://mlbenchmarks.org/) and what it really represents.
 - [[Prompt Engineering]] (how to ask), and [[Context Engineering]] (what goes into the context window) are the levels you have to elicis useful responses.

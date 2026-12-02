@@ -4,8 +4,8 @@
 - Remove filler words.
 - Speak with [[Openness|sincerity and passion]].
 - Speak [slowly](https://sive.rs/slow) and naturally. Your first reaction is usually outdated. Either it's an answer you came up with long ago and now use instead of thinking, or it's a knee-jerk emotional response to something in your past.
-  - Say "I don't know" more.
-  - Slow down when you are talking, don't try to play catch up between your mouth and your thoughts.
+	- Say "I don't know" more.
+	- Slow down when you are talking, don't try to play catch up between your mouth and your thoughts.
 - Aim to make liberal use of the _you_ pronoun.
 - Be concrete. Avoid vague, abstract phrases that don't anchor actions. Always use specific examples, figures, and defined situations.
 - No matter how correct you are, you won't get anywhere by making the other person feel stupid. Not being annoying is more important than being smart. Aim to make friends. [Friends are better than money. Almost anything money can do, friends can do better. In so many ways a friend with a boat is better than owning a boat](https://kk.org/thetechnium/68-bits-of-unsolicited-advice/).
@@ -26,10 +26,10 @@
 
 - There are [many lists with interesting questions](https://docs.google.com/document/d/1K_iFxFt9lh1i0mxKRIhOSd2e8X1LNvxnihbChKXhyOc/mobilebasic).
 - Ask people about their interests and challenges
-  - What topics have you been interested in lately?
-  - What are the biggest problems you are facing around X?
+	- What topics have you been interested in lately?
+	- What are the biggest problems you are facing around X?
 - Direct random questions might work for some people!
-  - What's the change you'd do to the current political system? Why hasn't it happened?
+	- What's the change you'd do to the current political system? Why hasn't it happened?
 - [[Thought Experiments]]
 - [Things to argue about over the holidays instead of politics](https://dynomight.net/arguments/). [More](https://dynomight.substack.com/p/arguments-2). And [even more](https://dynomight.substack.com/p/arguments-3).
 - Cognitive Reflection Test

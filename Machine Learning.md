@@ -10,8 +10,8 @@
 1. Make results (models, analysis, graphs, ...) reproducible (code, environment and data). Version your code, data and configuration. Make feature dependencies explicit in the code. Separate code from configuration.
 1. Test every part of the [[Systems|system]] ([ML Test Score](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/aad9f93b86b7addfea4c419b9100c6cdd26cacea.pdf)): data (distributions, unexpected values, biases, ...).
 1. Iterate. Deliver value first, then iterate. Go back to the first point and change one thing at a time. Machine Learning progress is nonlinear. It's really hard to tell in advance what's hard and what's easy.
-   - [Engineering projects generally move forward, but machine learning projects can completely stall. It's possible, even common, for a week spent on modeling data to result in no improvement whatsoever](https://medium.com/@l2k/why-are-machine-learning-projects-so-hard-to-manage-8e9b9cf49641).
-   - Track every experiment you do. Keep a reverse-[[Time|time]] sorted doc where you add bullet points of what [[Ideas|ideas]] you've tried and how they've gone. Look for data flywheel, harnessing the power of user-generated data to rapidly improve the whole system. These are powerful [[Feedback Loops]]. Attempt a portfolio of approaches.
+	- [Engineering projects generally move forward, but machine learning projects can completely stall. It's possible, even common, for a week spent on modeling data to result in no improvement whatsoever](https://medium.com/@l2k/why-are-machine-learning-projects-so-hard-to-manage-8e9b9cf49641).
+	- Track every experiment you do. Keep a reverse-[[Time|time]] sorted doc where you add bullet points of what [[Ideas|ideas]] you've tried and how they've gone. Look for data flywheel, harnessing the power of user-generated data to rapidly improve the whole system. These are powerful [[Feedback Loops]]. Attempt a portfolio of approaches.
 1. Explain your results in terms your audience cares about. [[Data Culture|Data is only useful as long as it's being used]].
 
 These points are expanded with more details in courses like [Made With ML](https://madewithml.com/).
@@ -29,35 +29,35 @@ These points are expanded with more details in courses like [Made With ML](https
 - [Evals replace LGTM-vibes development](https://newsletter.pragmaticengineer.com/p/evals). They systematize quality when outputs are non-deterministic.
 - [Error discovery is the eval equivalent of product discovery](https://www.lennysnewsletter.com/p/advanced-evals-how-to-find-and-fix). Discover which failures merit [[Metrics|measurement]] before writing metrics.
 - [Error analysis](https://youtu.be/ORrStCArmP4) workflow: build a simple trace viewer, review ~100 traces, annotate the first upstream failure ([open coding](https://shribe.eu/open-coding/)), cluster into [[Themes|themes]] ([axial coding](https://delvetool.com/blog/openaxialselective)), and use counts to prioritize.
-  - Log complete sessions: inputs, system prompts, retrieved context, tool calls/results, intermediate model calls, and final output. Render results as users experience them; expose metadata for filtering.
-  - Sample cluster representatives alongside random traces. Annotate at least 10 yourself before viewing agent suggestions to reduce automation bias. Accept or reject suggestions and keep reviewing until learning plateaus; ~100 is a useful target.
-  - Describe the user-visible problem; investigate technical causes later. Agents can catch contradictions but miss failures requiring product judgment.
-  - When real traces are scarce, bootstrap synthetic queries across task, persona, and request-type dimensions. Generate each scenario separately, discard unrealistic examples, and prefer real usage data.
+	- Log complete sessions: inputs, system prompts, retrieved context, tool calls/results, intermediate model calls, and final output. Render results as users experience them; expose metadata for filtering.
+	- Sample cluster representatives alongside random traces. Annotate at least 10 yourself before viewing agent suggestions to reduce automation bias. Accept or reject suggestions and keep reviewing until learning plateaus; ~100 is a useful target.
+	- Describe the user-visible problem; investigate technical causes later. Agents can catch contradictions but miss failures requiring product judgment.
+	- When real traces are scarce, bootstrap synthetic queries across task, persona, and request-type dimensions. Generate each scenario separately, discard unrealistic examples, and prefer real usage data.
 - [Evals are fundamentally "data science"](https://youtu.be/lA4MfpgF91Y). **Look at your data**, conduct experiments and measure where appropriate, and iterate metrics and approaches.
 - Pick the right evaluator: code-based assertions for deterministic failures; LLM-as-judge for subjective ones. Keep labels binary (PASS/FAIL) with human critiques. Partition data so the judge cannot memorize answers; validate the judge against human labels (TPR/TNR) before trusting it.
 - Run evals in CI/CD and keep monitoring with production data.
-  - Spot-checking only the case you fixed misses regressions. ["Sometimes prompt changes have unintended consequences on other parts of the system"](https://www.notion.com/a-new-shape-for-work). Write down the tasks and judging criteria, then rerun them all.
-  - [Analyze → measure → improve → automate → repeat](https://newsletter.pragmaticengineer.com/p/evals).
+	- Spot-checking only the case you fixed misses regressions. ["Sometimes prompt changes have unintended consequences on other parts of the system"](https://www.notion.com/a-new-shape-for-work). Write down the tasks and judging criteria, then rerun them all.
+	- [Analyze → measure → improve → automate → repeat](https://newsletter.pragmaticengineer.com/p/evals).
 - Good eval [[Metrics|metrics]]:
-  - Measure an error you've observed.
-  - Relates to a non-trivial issue you will iterate on.
-  - Are scoped to a specific failure.
-  - Have a binary outcome (not a 1–5 score).
-  - Is verifiable (i.e. human labels for LLM-as-a-Judge)
+	- Measure an error you've observed.
+	- Relates to a non-trivial issue you will iterate on.
+	- Are scoped to a specific failure.
+	- Have a binary outcome (not a 1–5 score).
+	- Is verifiable (i.e. human labels for LLM-as-a-Judge)
 
 ### The [Eval Loop](https://openai.com/index/evals-drive-next-chapter-of-ai/)
 
 1. **Specify**.
-   - Define what "great" means.
-   - Write down the purpose of your AI system in plain terms.
-   - The resulting golden set of examples should be a living, authoritative reference of your most skilled experts' judgment and taste for what "great" looks like.
-   - The process is iterative and messy.
+	- Define what "great" means.
+	- Write down the purpose of your AI system in plain terms.
+	- The resulting golden set of examples should be a living, authoritative reference of your most skilled experts' judgment and taste for what "great" looks like.
+	- The process is iterative and messy.
 2. **Measure**
-   - Test against real-world conditions. Reliably surface concrete examples of how and when the system is failing.
-   - Use examples drawn from real-world situations whenever possible.
+	- Test against real-world conditions. Reliably surface concrete examples of how and when the system is failing.
+	- Use examples drawn from real-world situations whenever possible.
 3. **Improve**
-   - Learn from errors.
-   - Addressing problems uncovered by your eval can take on many forms: refining prompts, adjusting data access, updating the eval itself to better reflect your goals, ...
+	- Learn from errors.
+	- Addressing problems uncovered by your eval can take on many forms: refining prompts, adjusting data access, updating the eval itself to better reflect your goals, ...
 
 ### ML In Production Resources
 

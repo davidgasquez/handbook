@@ -6,9 +6,9 @@ A mechanism is a tool that takes in inputs from multiple people, and uses these 
 
 - Software is eating Mechanism Design. Incentives can be encoded in [[blockchain|blockchains]].
 - The simpler a mechanism is, and the fewer parameters a mechanism has, the less space there is to insert hidden privilege for or against a targeted group. If a mechanism has fifty parameters that interact in complicated ways, then it's likely that for any desired outcome you can find parameters that will achieve that outcome.
-  - Fewer knobs makes it more resistant to overfit (to your worldview and use case) and corruption.
-  - The best engineering designs are those that remove things and make them implicit.
-  - Remember to keep fast [[Feedback Loops]] in mind when designing mechanisms.
+	- Fewer knobs makes it more resistant to overfit (to your worldview and use case) and corruption.
+	- The best engineering designs are those that remove things and make them implicit.
+	- Remember to keep fast [[Feedback Loops]] in mind when designing mechanisms.
 - Mechanism design flips game theory: choose rules (outcomes & payments) so strategic agents reach desired outcomes.
 - An agent's "type" is their private information that determines how much they value each possible outcome (e.g: a bidder's valuation for an item).
 - In quasilinear settings (utility = value − payment), mechanisms map reported types to decisions and transfers.
@@ -23,20 +23,20 @@ A mechanism is a tool that takes in inputs from multiple people, and uses these 
 - Some of the interesting properties of a mechanism are: local/bottom-up decision-making, can be combined in different layers (horizontal / vertical), and [[Modularity|modularity]].
 - Mechanisms should preserve human agency instead of replacing it.
 - The best mechanism designs work in real-life environments:
-  - Low-trust
-  - Adversarial behavior
-  - Disagreement
-  - Evolve quickly
-  - No pre-existing hidden legitimacy
-  - Partial consensus
+	- Low-trust
+	- Adversarial behavior
+	- Disagreement
+	- Evolve quickly
+	- No pre-existing hidden legitimacy
+	- Partial consensus
 
 ### Examples
 
 - Democracy. The input is votes, the output is who controls each seat in the government that was up for election.
 - Blockchain-awarded incentives for proof of work and proof of stake. The input is what blocks and other messages participants produce, the output is which chain the network accepts as canonical, and rewards are used to encourage "correct" behavior.
 - Auctions. The input is bids, the output is who gets the item being sold, and how much the buyer must pay.
-  - [Vickrey–Clarke–Groves auction](https://en.wikipedia.org/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_auction).
-  - [Second-price auction](https://en.wikipedia.org/wiki/Generalized_second-price_auction).
+	- [Vickrey–Clarke–Groves auction](https://en.wikipedia.org/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_auction).
+	- [Second-price auction](https://en.wikipedia.org/wiki/Generalized_second-price_auction).
 - Quadratic voting and funding as a way of coming to agreement on matters of [[Governance|governance]] and [[Public Goods Funding]].
 
 ### Resources

@@ -7,7 +7,7 @@
 - [Diplomacy](https://www.backstabbr.com/).
 - [The Schelling Game](https://www.lesswrong.com/posts/kM3Xd2mJeWtsGkgSW/the-schelling-game-a-k-a-the-coordination-game). Discern [[Coordination|Schelling points]] among the group.
 - [Aumann Agreement Game](https://docs.google.com/document/d/1gCKURs0Xdnb8PQS54rckS4CJUp8kCklKs2KKi7xDZdA/edit#). Also possible to [play online](https://web.archive.org/web/20241226132325/https://aumann.io/).
-  - [Calibration Questions](https://web.archive.org/web/20230828073617/https://today.yougov.com/topics/politics/articles-reports/2022/03/15/americans-misestimate-small-subgroups-population).
+	- [Calibration Questions](https://web.archive.org/web/20230828073617/https://today.yougov.com/topics/politics/articles-reports/2022/03/15/americans-misestimate-small-subgroups-population).
 - [Black Stories](https://detective-stories.com/).
 - [Stopots](https://stopots.com/es/). Choose a letter, think about things starting with it.
 - [Two Rooms and a Boom](https://boardgamegeek.com/boardgame/134352/two-rooms-and-boom). [Print and Play version](https://drive.google.com/drive/folders/1_jbxtyH0V0xACK_crdIbf-QMFv0aw7pr). [Online Version](https://www.playkaboom.com/) ([archived alternative](https://web.archive.org/web/20260610034836/http://tworooms.centralus.cloudapp.azure.com/)).
@@ -15,10 +15,10 @@
 - [Secret Hitler](https://www.secrethitler.com/assets/Secret_Hitler_Print_and_Play.pdf).
 - [Mafia](https://youtu.be/EDCwQe7P8T0).
 - [Green Team Wins](https://youtu.be/pmIS2CAF-tU).
-  - Choose between options.
-  - Answer an absurd question (best pizza topping).
-  - Fill the blank (before going to bed, I always ...).
-  - Can be in-group (a movie almost everyone has seen).
+	- Choose between options.
+	- Answer an absurd question (best pizza topping).
+	- Fill the blank (before going to bed, I always ...).
+	- Can be in-group (a movie almost everyone has seen).
 - [Two of these people are lying](https://youtu.be/NPaz6mFsSjU). Everyone puts a weird Wikipedia article. Someone pulls a random one. People should come up with a compelling description and the goal is to discern what is true and what is false.
 - [So Long Sucker](https://boardgamegeek.com/boardgame/8304/so-long-sucker).
 - [Nomic](https://en.wikipedia.org/wiki/Nomic).
@@ -42,17 +42,17 @@
 - Handmade [Chronology](https://boardgamegeek.com/boardgame/834/chronology). Write up events as a group, [then sort them out](https://boardgamegeek.com/video/47758/chronology/chronology-overview).
 - [Fermi guesses](https://fermi.gg/)
 - Fun Skill Based Minigames
-  - [Dialed Sound](https://dialed.gg/sound)
-  - [Eyeball](https://eyeball.rory.codes/)
-  - [Human Benchmark Aim Trainer](https://humanbenchmark.com/tests/aim)
-  - [Human Benchmark Reaction Time](https://humanbenchmark.com/tests/reactiontime)
-  - [Kuku Kube](https://rpg.kuku-kube.com/)
-  - [Got Rhythm](https://www.concerthotels.com/got-rhythm)
-  - [Corflex](https://corflex.gg/)
-  - [Multitasking Test](https://www.arealme.com/multitasking-test)
-  - [Meten](https://meten.app/)
-  - [Wiki Races](https://www.thewikigamedaily.com/)
-  - Real life skill games like sending a bottle cap as close as possible to the edge of the table
+	- [Dialed Sound](https://dialed.gg/sound)
+	- [Eyeball](https://eyeball.rory.codes/)
+	- [Human Benchmark Aim Trainer](https://humanbenchmark.com/tests/aim)
+	- [Human Benchmark Reaction Time](https://humanbenchmark.com/tests/reactiontime)
+	- [Kuku Kube](https://rpg.kuku-kube.com/)
+	- [Got Rhythm](https://www.concerthotels.com/got-rhythm)
+	- [Corflex](https://corflex.gg/)
+	- [Multitasking Test](https://www.arealme.com/multitasking-test)
+	- [Meten](https://meten.app/)
+	- [Wiki Races](https://www.thewikigamedaily.com/)
+	- Real life skill games like sending a bottle cap as close as possible to the edge of the table
 - [Jackbox Party Games](https://jackbox.tv/)
 - [Sloppy Forgeries](https://playfulsystems.com/sloppy-forgeries/)
 
@@ -70,7 +70,7 @@
 - [Duel](http://juddmadden.com/duel52/) and [Cuttle](https://www.pagat.com/combat/cuttle.html) ([rules](https://web.archive.org/web/20260224073859/https://www.cuttle.cards/img/cuttle_rules.pdf)) as 1v1 games.
 - [Regicide](https://boardgamegeek.com/boardgame/307002/regicide) ([how to play](https://badgersfrommars.com/en-us/pages/learn-to-play-regicide)).
 - [All Card Games](https://www.pagat.com/) and [more](https://www.parlettgames.uk/oricards/). A list of card games all around the world.
-  - Some more [modern games playable with a standard deck](https://drive.google.com/file/d/1DB2YF46s0oVFUSIpR9vxoGIbhpTKz2jw/view).
+	- Some more [modern games playable with a standard deck](https://drive.google.com/file/d/1DB2YF46s0oVFUSIpR9vxoGIbhpTKz2jw/view).
 
 ## Road Trip Games
 

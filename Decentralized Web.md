@@ -2,16 +2,16 @@
 
 - The decentralized web is more than [[Blockchain]] and [[Cryptocurrencies]]. [It means building in public, new types of incentives, real ownership of digital property, internet-wide login / identity](https://ckarchive.com/b/p9ueh9hp409k), ...
 - Treat payments and [[Identity|identity]] as [centralization attractors](https://newsletter.squishy.computer/p/web3).
-  - Both require consensus and trust, while their [[Network Effects|network effects]] reward the largest existing systems.
-  - Decentralizing them can redistribute power, but it does not eliminate preferential attachment or guarantee lasting decentralization.
+	- Both require consensus and trust, while their [[Network Effects|network effects]] reward the largest existing systems.
+	- Decentralizing them can redistribute power, but it does not eliminate preferential attachment or guarantee lasting decentralization.
 - Key decisions associated with maintaining and updating cryptonetwork protocols. As with every human organization, aligning interests and beliefs among human participants to reach agreement is the goal of [[governance]].
-  - [In cryptonetworks, these decisions are made by the community, using open and transparent mechanisms](https://onezero.medium.com/why-decentralization-matters-5e3f79f7638e). [[Decentralized Autonomous Organizations|DAOs]] don't need a boss!
-  - Cryptocurrencies have the [[Incentives]] to keep the users happy since forking is an option.
+	- [In cryptonetworks, these decisions are made by the community, using open and transparent mechanisms](https://onezero.medium.com/why-decentralization-matters-5e3f79f7638e). [[Decentralized Autonomous Organizations|DAOs]] don't need a boss!
+	- Cryptocurrencies have the [[Incentives]] to keep the users happy since forking is an option.
 - [Web3 is a decentralized internet. Under Web3, the internet is shared online and governed by the collective "we"](https://docs.google.com/document/d/1SWJw_NTyUvgdB_asRzsnVyKjciW8dZbeqQeUeWsEiQc).
 - The decentralized web incentivizes open source. That creates an ecosystem of composable and permissionless tools that increases the speed of innovation.
 - [Openness allows local groups to design systems for governance, identity, and other needs in ways that are compatible with local goals](https://vitalik.eth.limo/general/2025/09/24/openness_and_verifiability.html).
 - A way to look at the decentralized web movement is as a laboratory for economic, political, and social [[Experimentation|experiments]].
-  - The space encourages experimentation in a diverse set of fields like [[Governance]] or [[Finances]].
+	- The space encourages experimentation in a diverse set of fields like [[Governance]] or [[Finances]].
 - Networks aren't evenly distributed in the world. E.g: [we see the emergence of densely connected hubs—centralized islands in the internet](https://newsletter.squishy.computer/p/centralization-is-inevitable). Scale-free networks are power-law distributed and emerge due to preferential attachment (rich get richer feedback loops, also known as [[Network Effects]]).
 
 ## Resources
@@ -19,21 +19,21 @@
 - [The Complete Guide to Full Stack Web3 Development](https://dev.to/dabit3/the-complete-guide-to-full-stack-web3-development-4g74) and the [Web3 stack](https://web.archive.org/web/20250121074716/https://edgeandnode.com/blog/defining-the-web3-stack/).
 - [Kernel Community](https://kernel.community/).
 - Decentralized-friendly and open-source alternatives:
-  - [Trello](https://dework.xyz/)
-  - [Notion](https://web.archive.org/web/20241220080916/https://www.clarity.so/)
-  - [Medium](https://mirror.xyz/dashboard)
-  - [Imgur](https://www.pinata.cloud/)
-  - [Netlify](https://web.archive.org/web/20250105132652/https://fleek.co/)
-  - [Firebase](https://textile.io)
-  - Historical Dropbox alternatives are [Slik Safe](https://web.archive.org/web/20260812204903/https://www.sliksafe.com/) and [ChainSafe Files](https://blog.chainsafe.io/introducing-chainsafe-files/) (discontinued).
-  - [Publishing](https://docs.distributed.press/)
-  - [Git](https://radicle.xyz/)
+	- [Trello](https://dework.xyz/)
+	- [Notion](https://web.archive.org/web/20241220080916/https://www.clarity.so/)
+	- [Medium](https://mirror.xyz/dashboard)
+	- [Imgur](https://www.pinata.cloud/)
+	- [Netlify](https://web.archive.org/web/20250105132652/https://fleek.co/)
+	- [Firebase](https://textile.io)
+	- Historical Dropbox alternatives are [Slik Safe](https://web.archive.org/web/20260812204903/https://www.sliksafe.com/) and [ChainSafe Files](https://blog.chainsafe.io/introducing-chainsafe-files/) (discontinued).
+	- [Publishing](https://docs.distributed.press/)
+	- [Git](https://radicle.xyz/)
 
 ## Links
 
 - [Kernel](https://kernel.community/). An 8-week program covering crypto and web3.
 - [Crypto Canon](https://web.archive.org/web/20230219013152/https://a16z.com/2018/02/10/crypto-readings-resources/) - Great list of crypto readings and resources.
-  - [Understanding Crypto](https://web.archive.org/web/20230207021732/https://a16z.com/2020/04/30/explaining-crypto-from-a16z/) - Learn more about cryptocurrencies.
+	- [Understanding Crypto](https://web.archive.org/web/20230207021732/https://a16z.com/2020/04/30/explaining-crypto-from-a16z/) - Learn more about cryptocurrencies.
 - [DAOs, A Canon](https://a16zcrypto.com/posts/article/dao-canon/). Understand, build, and get involved with “decentralized autonomous organizations”.
 - [Trading View](https://www.tradingview.com/markets/cryptocurrencies/) - Crypto charts.
 - [Finematics](https://www.youtube.com/channel/UCh1ob28ceGdqohUnR7vBACA). Educational videos on DeFi (Decentralized Finance).

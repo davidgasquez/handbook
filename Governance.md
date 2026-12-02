@@ -11,7 +11,7 @@ Governance is a tool an [[Organizations|organization]] uses to decide where powe
 ## Local governance
 
 - Utopia can't be planned from scratch! Push decisions to the edges (localism) where they have [[incentives]] to make good choices.
-  - A good counterargument is that people might not be educated enough to make the best decision and a centralized institution could do it much better for them (e.g: a government banning lead from most products is credited with the most significant global drop in crime rates in decades).
+	- A good counterargument is that people might not be educated enough to make the best decision and a centralized institution could do it much better for them (e.g: a government banning lead from most products is credited with the most significant global drop in crime rates in decades).
 - Small groups that share a resource can often [[Coordination|make and enforce their own rules]]. Irrigation communities can take turns drawing water and penalize members who break the rules.
 - Workers in a [[Cooperatives|cooperative]] can decide together how to share profits.
 - [[Plurality]] looks for ways groups with different rules can cooperate and keep their autonomy.

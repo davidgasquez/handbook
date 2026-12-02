@@ -30,35 +30,35 @@ A few personal random ideas. A multitude of bad ideas is necessary for one good 
 ### Hyper Mega Awesome Game
 
 - Modular.
-  - Have some kind of state (main character, currency, ...) and multiple shards to play. Each shard could implement a different rule set or genre.
-  - Use [[AT Protocol]].
-  - [[Modularity]] can also be implemented on the graphics side. You can choose the graphics pack you like just like another cosmetic similar to Rimworld or Dwarf Fortress.
-  - Support external apps for certain tasks like trading.
+	- Have some kind of state (main character, currency, ...) and multiple shards to play. Each shard could implement a different rule set or genre.
+	- Use [[AT Protocol]].
+	- [[Modularity]] can also be implemented on the graphics side. You can choose the graphics pack you like just like another cosmetic similar to Rimworld or Dwarf Fortress.
+	- Support external apps for certain tasks like trading.
 - Player-driven.
-  - Everything is made by players and can be traded.
-  - Could use real-life currency and the developers only get a fee for each trade?
-  - Groups can take control of a region and build new things there.
+	- Everything is made by players and can be traded.
+	- Could use real-life currency and the developers only get a fee for each trade?
+	- Groups can take control of a region and build new things there.
 - Evolutionary.
-  - Systems (items, skills, monsters, ...) could be affected by evolutionary processes or driven by [[Artificial Intelligence Models]]
-  - Merging two skills could produce a new one (inheriting properties and perhaps with a small mutation).
-  - Monsters inside an area could develop resistance against what's killing them, forcing a change of metagame strategies.
-  - Quests rewards will also change dynamically like a market.
+	- Systems (items, skills, monsters, ...) could be affected by evolutionary processes or driven by [[Artificial Intelligence Models]]
+	- Merging two skills could produce a new one (inheriting properties and perhaps with a small mutation).
+	- Monsters inside an area could develop resistance against what's killing them, forcing a change of metagame strategies.
+	- Quests rewards will also change dynamically like a market.
 - GPS.
-  - Locations in the real world would be named similarly to the real place but with a twist given by a neural network.
+	- Locations in the real world would be named similarly to the real place but with a twist given by a neural network.
 - Asynchronous.
-  - Players can play at their own pace. Setup equipment and combat strategies that will be executed when you're offline.
-  - Builds feel like “programming a character,” not piloting one.
+	- Players can play at their own pace. Setup equipment and combat strategies that will be executed when you're offline.
+	- Builds feel like “programming a character,” not piloting one.
 - Extraction-based core loop.
-  - You go out on runs carrying loot at risk and must return to a safe base to secure it.
-  - Death during a run causes loss of unbanked items.
+	- You go out on runs carrying loot at risk and must return to a safe base to secure it.
+	- Death during a run causes loss of unbanked items.
 - Group Play.
-  - Groups have shared resources, upgrades, and long-term goals.
-  - Cooperative progress persists even when players play asynchronously.
-  - Group decisions matter more than individual optimization.
-  - Big enemies and events are defeated through accumulated group contributions.
+	- Groups have shared resources, upgrades, and long-term goals.
+	- Cooperative progress persists even when players play asynchronously.
+	- Group decisions matter more than individual optimization.
+	- Big enemies and events are defeated through accumulated group contributions.
 - Roguelike variability per run.
-  - Each run offers random modifiers that alter combat behavior (Hades-like).
-  - Builds must adapt dynamically rather than rely on a single optimal path.
+	- Each run offers random modifiers that alter combat behavior (Hades-like).
+	- Builds must adapt dynamically rather than rely on a single optimal path.
 
 ### Unconventional Changelogs
 
@@ -70,10 +70,10 @@ A few personal random ideas. A multitude of bad ideas is necessary for one good 
 
 - Create and maintain a _Company Changelog_ in a table (structured and parseable format) so it can be fed to something like Mixpanel or joined to other datasets to do analysis.
 - Add data from known sources:
-  - GitHub PRs
-  - OKRs
-  - Releases
-  - Holidays
+	- GitHub PRs
+	- OKRs
+	- Releases
+	- Holidays
 - Use something like GitHub Releases to publish the changes as artifacts for people to consume.
 
 ### Fake Currencies
@@ -83,11 +83,11 @@ A few personal random ideas. A multitude of bad ideas is necessary for one good 
 ### Open Knowledge Repository
 
 - Research.
-  - Each publication is a [[Git]] repository, where people can contribute to make corrections.
+	- Each publication is a [[Git]] repository, where people can contribute to make corrections.
 - Distillation. Deeply digesting ideas, and putting them together into a framework of thinking.
-  - Made by a small number of people with a strong vision and a deep investment in the article.
+	- Made by a small number of people with a strong vision and a deep investment in the article.
 - Publication.
-  - Should have different resolutions. E.g: Blog post for the general public, article for the scientific community, paper for the raw idea.
+	- Should have different resolutions. E.g: Blog post for the general public, article for the scientific community, paper for the raw idea.
 
 ### City Discovery
 
@@ -108,15 +108,15 @@ Would love to work on [a company/cooperative focused on improving things with da
 - Profit-sharing among the team
 - Purpose-driven
 - Combine competence with humanity
-  - Avoid bad software, treat customers fairly, communicate like humans, and run a tight operation
+	- Avoid bad software, treat customers fairly, communicate like humans, and run a tight operation
 - Use and promote open protocols
-  - Do not lock clients into systems, exploit credulity, or sell hype merely because buyers will pay
+	- Do not lock clients into systems, exploit credulity, or sell hype merely because buyers will pay
 - Protect autonomy, health, and a life outside work
 - Boring, valuable services, pragmatic
-  - Specialized consulting, contracting, education, ...
-  - [Bitter lessoned](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
+	- Specialized consulting, contracting, education, ...
+	- [Bitter lessoned](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
 - Trust precedes process
-  - Few meetings, rituals, dogmas, ...
+	- Few meetings, rituals, dogmas, ...
 
 ### Evolutionary Algorithms with LLMs
 

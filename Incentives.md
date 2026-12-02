@@ -11,14 +11,14 @@ Behavior is hard to fix. When people say they've learned their lesson, they unde
 - Humans are astonishingly bad at establishing incentives—we consistently invite manipulation and unintended consequences.
 - You can't force other people to change. You can, however, change just about everything else. And usually, that's enough!
 - Two types of incentives:
-  - Intrinsic incentives are internal—created by self-interest or desire.
-  - Extrinsic incentives are external—created by outside factors (reward, punishment).
+	- Intrinsic incentives are internal—created by self-interest or desire.
+	- Extrinsic incentives are external—created by outside factors (reward, punishment).
 - Designing incentives is hard. It is easy to design a bad incentive, which is worse than no incentive. It is especially hard to design a good incentive that relies on money. Money removes intrinsic incentives and attracts the wrong kind of behavior.
 - [Four components of effectively designed incentives are](https://dhruvmethi.substack.com/p/bureaucracy):
-  - Clear problem statement.
-  - Clear target metric to improve.
-  - Intentional [[Systems|system design]].
-  - Commitment to study the metric.
+	- Clear problem statement.
+	- Clear target metric to improve.
+	- Intentional [[Systems|system design]].
+	- Commitment to study the metric.
 - Human [[Values|values]] are highly dimensional. Nudging people in the right direction is hard, especially because nudges usually are very low-dimensional.
 - [Incentives might be perverse and the effects will be unexpected and contrary to the intentions of their designers](https://en.wikipedia.org/wiki/Perverse_incentive) (e.g. Hacktoberfest spamming Pull Requests on Open Source repositories causing more work for maintainers).
 

@@ -8,8 +8,8 @@ Management techniques like OKRs and similar [have many issues](https://news.ycom
 
 - The key result is a result, not a task (another framing: it's an outcome, not an input).
 - The key result is measurable, both in the sense that we can clearly define what success looks like, and we have the data points available to us.
-  - It may include a component that measures magnitude, and one that controls quality.
-  - Remember that because a key result means a number, numbers can and will be gamed.
+	- It may include a component that measures magnitude, and one that controls quality.
+	- Remember that because a key result means a number, numbers can and will be gamed.
 - The key result does not presuppose the exact program of work to do (and in fact leaves room for creative solutions).
 - The key result states assumptions about why the team KR affects the top-level KR.
 - The key result target should be informed by analysis.
@@ -21,8 +21,8 @@ Management techniques like OKRs and similar [have many issues](https://news.ycom
 
 1. Brainstorm draft KRs focusing more on the “shape” than the content.
 2. State your assumptions:
-   - Why does this team KR affect our company KR?
-   - Why this target number?
+	- Why does this team KR affect our company KR?
+	- Why this target number?
 3. Iterate and get [[Feedback|feedback]].
 4. Lock it in.
 

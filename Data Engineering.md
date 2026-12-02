@@ -1,14 +1,14 @@
 # Data Engineering
 
 - Gather as much domain knowledge as possible. Technical knowledge is not enough. Then prioritize:
-  - **Fidelity:** how reliably can data be transferred and stored without corruption or loss?
-  - **Capacity:** how much data can be moved and how quickly?
-  - **Reliability:** how well can systems recover from outages and incidents?
-  - **Speed of execution:** how quickly can you get a new data source up and running?
+	- **Fidelity:** how reliably can data be transferred and stored without corruption or loss?
+	- **Capacity:** how much data can be moved and how quickly?
+	- **Reliability:** how well can systems recover from outages and incidents?
+	- **Speed of execution:** how quickly can you get a new data source up and running?
 - [Agents can write pipelines and queries, but a person must still own the correctness of their results](https://motherduck.com/blog/the-data-intelligence-engineer/).
 - Consider[giving domain experts ownership from data creation through use, including the shared context for analytical and coding agents](https://x.com/teodorio/status/2121975797212651672).
 - If it can be solved with SQL, stick to SQL.
-  - SQL will be the abstraction layer in streaming too so you don't have to care about incremental materialization or timely dataflows.
+	- SQL will be the abstraction layer in streaming too so you don't have to care about incremental materialization or timely dataflows.
 - A [consistent pattern](https://www.startdataengineering.com/post/design-patterns/) across your data pipelines helps devs communicate easily and understand code better.
 - Data Engineering can learn from decentralized systems [[Ideas|ideas]] like content-addressed data, immutability, and [[Idempotence]].
 - [Schemas aren't eliminated by using a "schemaless" data store](https://ludic.mataroa.blog/blog/flexible-schemas-are-the-mindkiller/) (like a NoSQL database). They're just pushed to the reading layer.
@@ -39,22 +39,22 @@ graph LR;
 ```
 
 - In each step of the pipeline there are producers of data and consumers. Consumers can also be producers, e.g `B` is both consumer of `A`'s data and producer of `D`'s data.
-  - Decouple producers and consumers adding a layer in between. That can be something as simple as a text file or as complex as a [[Databases|database]].
+	- Decouple producers and consumers adding a layer in between. That can be something as simple as a text file or as complex as a [[Databases|database]].
 - **Schemas change**. Most of the time you won't be there at the exact time of the change so aim to save everything.
-  - Ideally, the schema will evolve in a backward-compatible way:
-    - Data types don't change in the same column.
-    - Columns are either deleted or added but never renamed.
+	- Ideally, the schema will evolve in a backward-compatible way:
+		- Data types don't change in the same column.
+		- Columns are either deleted or added but never renamed.
 - Create a few extra columns like `processed_at` or `schema_version`.
 - Generate stats to provide the operator with [[Feedback|feedback]].
 - Data coming from pipelines should be easily reproducible. If you want to re-run a process, you should ensure that it will always produce the same result. This can be achieved by enforcing the [Functional Data Engineering Paradigm](https://medium.com/@maximebeauchemin/functional-data-engineering-a-modern-paradigm-for-batch-data-processing-2327ec32c42a).
 - [Event Sourcing is a great pattern when implementing a new system since it couples state with business logic](https://youtu.be/XxKnTusccUM).
-  - State is a projection of history. Keep the history and reconstruct the state!
+	- State is a projection of history. Keep the history and reconstruct the state!
 - Embrace immutability:
-  - [Avoid state and mutable data. Functions should always yield the same result!](https://twitter.com/sbalnojan/status/1521477031405531136)
-  - Objects will be more thread-safe inside a program.
-  - Easier to reason about the flow of a program.
-  - Easier to debug and troubleshoot problems.
-  - [We need immutability to coordinate at a distance and we can afford immutability, as storage gets cheaper](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf).
+	- [Avoid state and mutable data. Functions should always yield the same result!](https://twitter.com/sbalnojan/status/1521477031405531136)
+	- Objects will be more thread-safe inside a program.
+	- Easier to reason about the flow of a program.
+	- Easier to debug and troubleshoot problems.
+	- [We need immutability to coordinate at a distance and we can afford immutability, as storage gets cheaper](https://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper16.pdf).
 
 ## Great Blog Posts
 

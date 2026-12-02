@@ -4,57 +4,57 @@
 - Understand the base and build from it. First-principles method. Seek the big picture understanding - [[Focus|focus]] on concepts not details.
 - [Don't delegate understanding](https://stephango.com/understand). When you outsource hard things without learning how they work, you become dependent on [[Systems|systems]] that profit from extraction and intervention.
 - Read about topics you care about, observe the world around you and keep a beginner's mind (*shoshin*).
-  - Find a mentor if you can and ask them questions.
+	- Find a mentor if you can and ask them questions.
 - Don't be afraid to [[Asking Questions|ask a question]] that may sound stupid because 99% of the time everyone else is thinking of the same question and is too embarrassed to ask it.
 - You can apply [The Feynman Technique](https://www.farnamstreetblog.com/2012/04/learn-anything-faster-with-the-feynman-technique/):
-  1. Identify the subject.
-  2. Teach it to a child. Use simple vocabulary and make it short. Keep questions and answers simple.
-  3. Identify your knowledge gaps. What are you missing?
-  4. Organize and Simplify. Tell a story to teach. Analogies help here!
+	1. Identify the subject.
+	2. Teach it to a child. Use simple vocabulary and make it short. Keep questions and answers simple.
+	3. Identify your knowledge gaps. What are you missing?
+	4. Organize and Simplify. Tell a story to teach. Analogies help here!
 - Follow the guidelines stated in Coursera's [*Learning How to Learn* summary](https://www.reddit.com/r/GetMotivated/comments/5950tm/text_i_just_finished_the_online_coursera_course/).
 - Write down the process that worked best for you. Keep improving the process with the learning from failed experiences. Pain is also information... sometimes you have to learn it the hard way. [Learn by iterating over the process](https://twitter.com/naval/status/1052856864965152769).
 - There are two categories of learning. [Mix them both to learn faster](https://www.joshwcomeau.com/blog/how-to-learn-stuff-quickly/).
-  1. **Guided:** Reading a tutorial, taking a course, watching a YouTube video. Anything where you're following a guide.
-  2. **Unguided:** Creating your own projects from scratch, extending a tutorial, looking things up in the docs. Anything where you aren't following a guide.
+	1. **Guided:** Reading a tutorial, taking a course, watching a YouTube video. Anything where you're following a guide.
+	2. **Unguided:** Creating your own projects from scratch, extending a tutorial, looking things up in the docs. Anything where you aren't following a guide.
 - Learn to [[Asking Questions|ask better questions]]. Distill what you know to figure out what part you're missing or which link is missing.
 - Friction is when learning happens. If you hunt for removing all friction, you are unlikely to learn.
 - Learn by [[Writing]]:
-  1. Pick a topic.
-  2. Read and/or discuss with others (a bit).
-  3. Explain and defend your current, incredibly premature hypothesis, in writing (or conversation).
-  4. Find and list weaknesses in your case.
-  5. Pick a sub-question and do more reading/discussing.
-  6. Revise your claim / switch sides.
-  7. Repeat steps 3-6 a bunch.
+	1. Pick a topic.
+	2. Read and/or discuss with others (a bit).
+	3. Explain and defend your current, incredibly premature hypothesis, in writing (or conversation).
+	4. Find and list weaknesses in your case.
+	5. Pick a sub-question and do more reading/discussing.
+	6. Revise your claim / switch sides.
+	7. Repeat steps 3-6 a bunch.
 - People learn when they're surprised.
 - Everything is an experiment. Optimize for being able to run fast experiments so you can learn faster.
 - There are two modes of thinking:
-  - Focused: When you're actively trying to learn something. One task at a time.
-  - Diffuse: Relaxed thinking style that connects your learning while you're doing other tasks (playing, sleeping, doing exercise, ...).
+	- Focused: When you're actively trying to learn something. One task at a time.
+	- Diffuse: Relaxed thinking style that connects your learning while you're doing other tasks (playing, sleeping, doing exercise, ...).
 - Reading is a meta-skill. Learn to read and understand so you can trade time reading for some skills.
 - Experience ideas directly. Use the [ADEPT](https://betterexplained.com/articles/adept-method/) method as a [[Checklist]] for what helps a concept click:
-  - Have an Analogy about it.
-  - Visualize it in a Diagram.
-  - Gather Examples. Examples are an amazing way to learn things!
-    - Examples are an excellent way to resolve lossy information transfer - they're a completely different channel of [[Communication|communication]] than normal. If nothing else, they serve as an error check.
-    - Examples are a great way to transfer tacit knowledge, without necessarily making it legible - this is what it means to build intuition.
-  - Come up with a Plain-English description of the concept.
-  - Then, dive into the Technical side.
+	- Have an Analogy about it.
+	- Visualize it in a Diagram.
+	- Gather Examples. Examples are an amazing way to learn things!
+		- Examples are an excellent way to resolve lossy information transfer - they're a completely different channel of [[Communication|communication]] than normal. If nothing else, they serve as an error check.
+		- Examples are a great way to transfer tacit knowledge, without necessarily making it legible - this is what it means to build intuition.
+	- Come up with a Plain-English description of the concept.
+	- Then, dive into the Technical side.
 - When discovering a pattern, try to abstract it as much as you can instead of applying it only to a certain area. Once you make this abstraction you will have a new [[Mental Models|mental model]].
 - Learning to program shapes the mind the same way learning a new language does. Each new word, concept or expression helps you model the world.
 - [Experts](https://boydkane.com/essays/experts) work more efficiently than novices by seeing the actual problem clearly and avoiding self-created obstacles.
-  - Novices often don't recognize when decisions need to be made, missing opportunities experts immediately see.
-  - Progress requires finding a sympathetic expert willing to have unstructured conversations and exploring niche areas deeply.
+	- Novices often don't recognize when decisions need to be made, missing opportunities experts immediately see.
+	- Progress requires finding a sympathetic expert willing to have unstructured conversations and exploring niche areas deeply.
 - Use [[Spaced Repetition]] and get some [[Sleep]].
 - [Test your knowledge easily and often and iterate](https://youtu.be/Y_B6VADhY84?list=WL). It's the number of iterations, not the number of hours, that drives learning. Shorten the [[Feedback Loops]]. You don't need to know everything to start. Start and you'll learn things along the way (just-in-time / JIT learning).
 - Develop strategies instead of procedures. Do this by interleaving different problems. Learning to learn is an art in itself.
 - One of the most important things to encourage in the early stages of a new skill is the development of good form. Once you have it, trying harder works, whereas if you don't have it, trying harder just leads to a lot of frustration and discouragement. And of course, if you have bad [[Habits]] right from the start, they're only going to get harder and harder to fix as you ingrain them through practice.
 - Most knowledge worth having comes from **practice**. It comes from **doing**. [It comes from **creating**](https://blog.tjcx.me/p/consume-less-create-more).
 - [To get real expertise, you need these criteria](https://youtu.be/5eW6Eagr9XA):
-  1. Many repeated attempts with feedback.
-  2. Valid environment (few random events, controlled, ...).
-  3. Timely feedback.
-  4. Deliberate practice.
+	1. Many repeated attempts with feedback.
+	2. Valid environment (few random events, controlled, ...).
+	3. Timely feedback.
+	4. Deliberate practice.
 - Knowledge is built up through layers. You need more basic knowledge before you can access more advanced knowledge. You can't learn things that are too far removed from your knowledge tree.
 - Lasting and solid foundations are made by experiencing.
 - For some subjects, [there's no speed limit](https://sive.rs/kimo). If you're more driven than most people, you can do way more than anyone expects.
@@ -98,9 +98,9 @@
 right in your browser.
 - [Hackr](http://hackr.io/) - Search for courses on any language, framework or [[Programming]] topic
 - Hardware
-  - [UserBenchmark](https://gpu.userbenchmark.com/) - Compare GPUs
-  - [PC Part Picker](https://pcpartpicker.com/) - Build guides, which cover systems for all use-cases and budgets, or create your own and share it with our community
-  - [Logical Increments](http://www.logicalincrements.com/) - The PC builder's tier list
+	- [UserBenchmark](https://gpu.userbenchmark.com/) - Compare GPUs
+	- [PC Part Picker](https://pcpartpicker.com/) - Build guides, which cover systems for all use-cases and budgets, or create your own and share it with our community
+	- [Logical Increments](http://www.logicalincrements.com/) - The PC builder's tier list
 
 ### Others
 
@@ -110,6 +110,6 @@ right in your browser.
 - [Learn Genetics](https://learn.genetics.utah.edu/). Genetics science learning resources.
 - [Metaknowledge](https://github.com/RichardLitt/meta-knowledge) - A list of knowledge repositories from multiple people.
 - [[Privacy]]
-  - [Reddit r/privacy  Wiki](https://www.reddit.com/r/privacy/wiki/index) - Guide to becoming more secure online.
-  - [Privacy Tools](https://www.privacytools.io/) - Provides knowledge and tools to protect your privacy against global mass surveillance.
+	- [Reddit r/privacy  Wiki](https://www.reddit.com/r/privacy/wiki/index) - Guide to becoming more secure online.
+	- [Privacy Tools](https://www.privacytools.io/) - Provides knowledge and tools to protect your privacy against global mass surveillance.
 - [Track Awesome List](https://www.trackawesomelist.com/). Track [awesome](https://github.com/sindresorhus/awesome) lists about all kinds of interesting topics.

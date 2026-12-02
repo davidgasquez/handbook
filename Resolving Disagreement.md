@@ -6,7 +6,7 @@ We should be arguing in a constructive fashion: treating arguments as an opportu
 
 - Epistemic humility. "It's possible that I might be the one who's wrong here".
 - Arguments are not soldiers. Most people go into debate with a war-like mentality, they feel they must fly the flag for all points that their side supports, regardless of how much they actually agree with them.
-  - Do not be afraid to agree with the arguments of the other side when they strike you as reasonable, and critique the arguments of your own side when they strike you as unreasonable.
+	- Do not be afraid to agree with the arguments of the other side when they strike you as reasonable, and critique the arguments of your own side when they strike you as unreasonable.
 - Maintain civilized discourse even when stakes feel high. [The belief that "if a fight is important to you, fight nasty"](https://slatestarcodex.com/2014/02/23/in-favor-of-niceness-community-and-civilization/) undermines the very foundations of productive disagreement. Using deceptive tactics, personal attacks, or silencing opponents may feel effective short-term but degrades the social infrastructure that makes rational discourse possible.
 - Good faith. An assumption that people believe things for causal reasons. Assume good intentions.
 - Confidence in the existence of objective truth or a better position.
@@ -17,11 +17,11 @@ We should be arguing in a constructive fashion: treating arguments as an opportu
 - If you debate it right, you'll end up respecting the other person.
 - [Sometimes, you'll end up with **high-level generators of disagreement**](https://slatestarcodex.com/2018/05/08/varieties-of-argumentative-experience/). They are what remain when everyone understands exactly what's being argued, and agrees on what all the evidence says, but has vague and hard-to-define reasons for disagreeing anyway.
 - [Make disagreement fun](https://twitter.com/waitbutwhy/status/1461620476363612169):
-  - Your motivation for arguing is more "obsession with finding the truth" than "winning a competitive game".
-  - Adjust your conviction level to fit your knowledge of the topic.
-  - Attack my ideas, not people. Assume everyone is doing the same and don't take disagreements personally.
-  - Never agree with me just for the sake of being agreeable.
-  - Acknowledge when you are wrong.
+	- Your motivation for arguing is more "obsession with finding the truth" than "winning a competitive game".
+	- Adjust your conviction level to fit your knowledge of the topic.
+	- Attack my ideas, not people. Assume everyone is doing the same and don't take disagreements personally.
+	- Never agree with me just for the sake of being agreeable.
+	- Acknowledge when you are wrong.
 
 [Specific strategies we can employ to make sure a debate stays as constructive as possible](http://www.liamrosen.com/arguments.html):
 

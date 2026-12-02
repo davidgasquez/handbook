@@ -3,12 +3,12 @@
 > You enjoy a trip three times. Getting ready for it, while traveling, and when you remember it. Good memories appreciate over time!
 
 - Select a theme and make sure everyone is on the same page.
-  - Organize your travel around passions instead of pure destinations.
+	- Organize your travel around passions instead of pure destinations.
 - Agree on a budget ballpark before planning. This will make decisions easier down the road.
-  - Ensure you have similar budget expectations. This determines so many things! It's not just about paying an equal share.
+	- Ensure you have similar budget expectations. This determines so many things! It's not just about paying an equal share.
 - Have a flexible schedule. Don't try to control things too much. It will never go as planned and you'll end up ruining your own personal experience.
 - If needed, assign people or smaller groups to make decisions about certain areas (food, activities, ...). [[Coordination]] is hard when people are not paid to coordinate (work).
-  - You can assign a benevolent dictator to make decisions and organize people.
+	- You can assign a benevolent dictator to make decisions and organize people.
 - Ask everyone to make a list of things they would like to see/do.
 - Bring card/board games for long travel days.
 - [FlightAware](https://www.flightaware.com/) is the best free phone app for the status of your flight.

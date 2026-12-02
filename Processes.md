@@ -23,7 +23,7 @@ Write down processes, take measurements and then iterate. **Speed of iteration b
 When designing a process, look for these properties:
 
 - Algorithmic. So you don't need to think about choices. This reduces mental overhead and anxiety (The Paradox of Choice).
-  - A way to reduce choices is self-binding (like Ulysses did). Limiting our actions in the future will reduce the choices we'll need to make.
+	- A way to reduce choices is self-binding (like Ulysses did). Limiting our actions in the future will reduce the choices we'll need to make.
 - Flexible. Make it fluid enough to keep up with changes. [Loopholes will be abused](https://www.youtube.com/watch?v=dDYFiq1l5Dg) if the process can't change quickly enough to fix itself.
 - Low Friction. Simple processes are easier to understand and apply. [Trivial inconveniences usually have more implications than they seem](https://www.lesswrong.com/posts/reitXJgJXFzKpdKyd/beware-trivial-inconveniences).
 - Short [[Feedback Loops]]. Show the results as soon as you can.

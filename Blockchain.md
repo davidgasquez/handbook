@@ -1,18 +1,18 @@
 # Blockchain
 
 - [A blockchain is a decentralized database](https://www.youtube.com/watch?v=bBC-nXj3Ng4).
-  - A blockchain is a worse [[Databases|database]]. It is slower, requires way more storage and compute, doesn't have customer support, etc. [But has one dimension along which it is radically different. No single entity or small group of entities controls it](https://continuations.com/web3crypto-why-bother).
+	- A blockchain is a worse [[Databases|database]]. It is slower, requires way more storage and compute, doesn't have customer support, etc. [But has one dimension along which it is radically different. No single entity or small group of entities controls it](https://continuations.com/web3crypto-why-bother).
 - Blockchains solve the Byzantine Generals Problem: [How do participants in a decentralized network communicate and coordinate with each other towards some action without relying on a trusted third-party?](https://a16zcrypto.com/posts/article/crypto-glossary/).
-  - Blockchains are often called "trustless", but they reduce rather than eliminate trust: their consensus mechanisms let participants agree on canonical state, not objective truth.
-  - Power and trust are distributed (or shared) among the network's stakeholders (e.g. developers, miners, and consumers), rather than concentrated in a single individual or entity (e.g. banks, governments, and financial institutions).
-  - Blockchains make agreed state and deterministic execution publicly verifiable and difficult to alter. Smart-contract bugs, protocol upgrades, client implementations, and oracle inputs still require human [[Governance|governance]] and institutions.
-  - Blockchains allow permissionless innovation.
+	- Blockchains are often called "trustless", but they reduce rather than eliminate trust: their consensus mechanisms let participants agree on canonical state, not objective truth.
+	- Power and trust are distributed (or shared) among the network's stakeholders (e.g. developers, miners, and consumers), rather than concentrated in a single individual or entity (e.g. banks, governments, and financial institutions).
+	- Blockchains make agreed state and deterministic execution publicly verifiable and difficult to alter. Smart-contract bugs, protocol upgrades, client implementations, and oracle inputs still require human [[Governance|governance]] and institutions.
+	- Blockchains allow permissionless innovation.
 - Blockchains are useful when these conditions are met:
-  - The resource is scarce (limited).
-  - Fungible (there isn't a difference between two items. eg. storing files). All the coins are mutually interchangeable.
-  - The resource can be provided by a lot of people.
+	- The resource is scarce (limited).
+	- Fungible (there isn't a difference between two items. eg. storing files). All the coins are mutually interchangeable.
+	- The resource can be provided by a lot of people.
 - Smart contracts can be defined as code that's replicated and executed on all the blockchain nodes.
-  - You can encode "[[Incentives|incentives]]" in a smart contract that will be enforced by the code. This drives behavior.
+	- You can encode "[[Incentives|incentives]]" in a smart contract that will be enforced by the code. This drives behavior.
 - Smart contracts allow permissionless composability. [Composability allows anyone in a network to take existing programs and adapt or build on top of them, it unlocks completely new use cases that don't exist in our world](https://a16zcrypto.com/posts/article/how-composability-unlocks-crypto-and-everything-else/).
 - [Blockchains could replace networks with markets](https://twitter.com/naval/status/877467629308395521).
 - [They can be thought of as social and economic laboratories because they're great for experimenting with novel concepts at scale](https://x.com/binji_x/status/1891929209737470024).
@@ -20,9 +20,9 @@
 - Blockchains can be used to ensure the best output in prisoner's dilemma style interactions. Write a smart contract that does X when everyone has added the money and no one will be able to betray.
 - Blockchains can be a censorship-resistant payment rail for people under coercive regimes.
 - Blockchains solve distribution problems but they don't solve the problem of who will add the money to the ecosystem. That's a political one. Unless there are good incentives to move to blockchains.
-  - Once a system moves to a blockchain, it'll get its properties (e.g: transparency and verifiability).
-  - A blockchain can verify that an on-chain record has not changed, but not that its original off-chain claim was true. [Tokenized natural assets still require measurement systems, trusted oracles, governance, and safeguards against double counting](https://www.usv.com/writing/2021/04/tokenized-natural-assets/).
+	- Once a system moves to a blockchain, it'll get its properties (e.g: transparency and verifiability).
+	- A blockchain can verify that an on-chain record has not changed, but not that its original off-chain claim was true. [Tokenized natural assets still require measurement systems, trusted oracles, governance, and safeguards against double counting](https://www.usv.com/writing/2021/04/tokenized-natural-assets/).
 - Open source has the failure mode of not enough incentives, cryptocurrency has the failure mode of excessive and overly concentrated incentives.
 - Blockchain incentives have large real-world undesired second-order consequences. E.g: Bitcoin incentivizes miners to use a lot of energy.
 - [Markets are useful when prices measure an underlying reality](https://www.stephendiehl.com/posts/bad_place_2026/).
-  - Many crypto assets are self-referential games: the price mostly measures belief that someone else will buy later, not productive enterprise or external value.
+	- Many crypto assets are self-referential games: the price mostly measures belief that someone else will buy later, not productive enterprise or external value.

@@ -1,10 +1,10 @@
 # Journaling
 
 - Journaling is a "keystone" habit. It tightly locks all of your other [[habits]] in place.
-  - Every day at some point, just open up a diary, add the date, then start writing. Write what you did today, and how you are feeling, even if it seems boring.
-  - [Use it as a place to ask yourself questions, and answer them](https://sive.rs/dj).
+	- Every day at some point, just open up a diary, add the date, then start writing. Write what you did today, and how you are feeling, even if it seems boring.
+	- [Use it as a place to ask yourself questions, and answer them](https://sive.rs/dj).
 - It helps build a self-evaluation loop in your life. It gives you the ability to discover what you were [[Thinking|thinking]] and how the decisions turned out. If you don't reflect on your past, any improvements you do in the [[Future|future]] will be by chance.
-  - You're doing this for your future self. Future you will want to look back at this [[Time|time]] in your life, and find out what you were actually doing, day-to-day, and how you really felt back then. It will help you make better decisions.
+	- You're doing this for your future self. Future you will want to look back at this [[Time|time]] in your life, and find out what you were actually doing, day-to-day, and how you really felt back then. It will help you make better decisions.
 - When you are in an intensely emotional mood, journaling can help you more fully experience and understand those emotions.
 - [Journal about things, people, or situations for which you are grateful](https://youtu.be/fSwpe8r50_o). Consider including negative situations like avoiding an accident, for instance. **Be specific!**
 - If you care about your thoughts, keep them.
@@ -15,11 +15,11 @@
 - [Journaling is a tool you can use to better manage your mental health](https://nesslabs.com/dear-diary).
 - There are many methods. Start with a simple one like "what you worked on, what you learned, what didn't work, and what you want to try next".
 - Weekly Review:
-  - [Systematically review older work to find patterns in where you got it wrong and right](https://pluralistic.net/2021/05/09/the-memex-method/).
-  - [Review what happened during the week](https://www.benkuhn.net/weekly/). How did the week go? Write down a list of topics to think about and take written notes on each topic as you think about them.
-  - Review a set of recurrent prompts. Tweak them over time. For example:
-  - Consistency at your core [[habits]] this week ([[Fitness]], [[Routine]], [[Productivity]], etc.). How can you tweak them to be more consistent or more useful?
-  - What did you do this week that was a mistake and how can you avoid repeating it?
-    - What would you like to accomplish next week?
-      - Do you need to clarify something?
-      - Which actions will move you closer to your [[goals]]?
+	- [Systematically review older work to find patterns in where you got it wrong and right](https://pluralistic.net/2021/05/09/the-memex-method/).
+	- [Review what happened during the week](https://www.benkuhn.net/weekly/). How did the week go? Write down a list of topics to think about and take written notes on each topic as you think about them.
+	- Review a set of recurrent prompts. Tweak them over time. For example:
+	- Consistency at your core [[habits]] this week ([[Fitness]], [[Routine]], [[Productivity]], etc.). How can you tweak them to be more consistent or more useful?
+	- What did you do this week that was a mistake and how can you avoid repeating it?
+		- What would you like to accomplish next week?
+			- Do you need to clarify something?
+			- Which actions will move you closer to your [[goals]]?

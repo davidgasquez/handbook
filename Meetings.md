@@ -23,10 +23,10 @@ Meetings are essential for brainstorming and group decision-making, but they oft
 - [End meetings on time to respect everyone's schedule](https://abitmighty.com/posts/the-ultimate-meeting-culture).
 - You can add [[feedback]] as an agenda item, and ask the participants to take a few minutes to jot down feedback for the next meeting.
 - When asking for a meeting, send a message with:
-  1. **Purpose.** State reason for meeting. Include necessary information, links, context, ...
-  2. **Duration.** State restrictions (i.e. "at least 30 min", "at most 50 min").
-  3. **Date.** State restrictions (i.e. "must happen before Aug 8.")
-  4. **Suggestions.** Pick three reasonable choices given restrictions and suggest them up front.
+	1. **Purpose.** State reason for meeting. Include necessary information, links, context, ...
+	2. **Duration.** State restrictions (i.e. "at least 30 min", "at most 50 min").
+	3. **Date.** State restrictions (i.e. "must happen before Aug 8.")
+	4. **Suggestions.** Pick three reasonable choices given restrictions and suggest them up front.
 
 ## [Attendee Best Practices](https://abitmighty.com/posts/the-ultimate-meeting-culture)
 

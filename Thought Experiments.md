@@ -25,5 +25,5 @@ These thought experiments are useful for evaluating your beliefs and reasoning. 
 - You can clone yourself for $100. How many times would you do it?
 - Is dying to Russian roulette an accident or a suicide?
 - Cryonics.
-  - Is like getting to a hospital in the future.
-  - What if you wake up in a dystopian future?
+	- Is like getting to a hospital in the future.
+	- What if you wake up in a dystopian future?

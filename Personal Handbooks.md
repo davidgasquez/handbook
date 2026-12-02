@@ -5,12 +5,12 @@ Personal knowledge bases allow compound [[Learning|learning]] and make it easier
 - Simple, open source and multi-platform. Works offline, uses plain text files, and has a backup mechanism similar to [[Git]].
 - [[Focus]] on capturing [[Ideas|ideas]] and content as fast as possible.
 - Should be managed as a graph:
-  - Nodes are notes or smaller graphs. [Notes should be atomic, concept-oriented and densely linked](https://notes.andymatuschak.org/z4SDCZQeRo4xFEQ8H4qrSqd68ucpgE6LU155C).
-  - Bidirectional links connecting nodes.
-  - Nodes can have several parents (concepts).
-  - Users can remix and connect ideas in multiple overlapping hierarchies.
+	- Nodes are notes or smaller graphs. [Notes should be atomic, concept-oriented and densely linked](https://notes.andymatuschak.org/z4SDCZQeRo4xFEQ8H4qrSqd68ucpgE6LU155C).
+	- Bidirectional links connecting nodes.
+	- Nodes can have several parents (concepts).
+	- Users can remix and connect ideas in multiple overlapping hierarchies.
 - [Each concept can be linked to external content (video, book, audio)](https://www.notion.so/Models-bb0f4bfd3cd140b3a00cd955e61003f9).
-  - Content can have tags (related concepts).
+	- Content can have tags (related concepts).
 - Can be made public.
 - Personal knowledge bases can be personal [ontologies with similar core components (individuals, classes, attributes, relations, ...)](https://en.wikipedia.org/wiki/Ontology_components).
 

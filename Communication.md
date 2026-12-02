@@ -9,12 +9,12 @@ Communication is the [[Science|science]] of transmitting knowledge to other huma
 - **You cannot not communicate**. Not discussing the elephant in the room is communicating. Few things are as important to study, practice, and perfect as clear communication.
 - Whenever possible, communicate directly with those you're addressing rather than passing the message through intermediaries.
 - Communication between [a large group](https://twitter.com/RichRogers_/status/1159872097205805056) is hard. Noise in the [[Processes|processes]] might change the message and cause conflicts. Nuance is hard to convey in groups.
-  - The [biggest problem with communication is the illusion that it has been accomplished](https://jabian.com/blog/the-illusion-of-communication).
+	- The [biggest problem with communication is the illusion that it has been accomplished](https://jabian.com/blog/the-illusion-of-communication).
 - Some tips to simplify communications:
-  - Use a few bullet points to put attention on the main points you want to convey.
-  - Without going overboard, use a tasteful amount of graphic design (e.g: bolding one key sentence).
-  - Break up a giant nuanced block into sections.
-  - If something is critical, make it visual.
+	- Use a few bullet points to put attention on the main points you want to convey.
+	- Without going overboard, use a tasteful amount of graphic design (e.g: bolding one key sentence).
+	- Break up a giant nuanced block into sections.
+	- If something is critical, make it visual.
 - **Beware [semantic diffusion](https://martinfowler.com/bliki/SemanticDiffusion.html)**. Popular terms lose their precise meaning as they spread through repeated misinterpretation. Complex ideas get simplified, then distorted, like a game of telephone. The more desirable a term sounds, the more likely it gets misappropriated. Keep pointing back to original definitions rather than abandoning diffused terms.
 - [Use plain language for complex concepts](https://www.scientificdiscovery.dev/p/salonis-guide-to-data-visualization) — most [[Ideas|ideas]] can be understood by most people if explained clearly. But keep jargon when precision matters (e.g., distinguishing mean from median); in those cases, add a brief definition alongside the technical term.
 - [[Data Visualization]] can communicate faster than 1,000 words; [that power comes with responsibility](https://www.scientificdiscovery.dev/p/salonis-guide-to-data-visualization) — misleading charts spread just as easily as accurate ones.

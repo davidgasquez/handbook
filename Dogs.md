@@ -29,9 +29,9 @@
 - Change your [[Routine]] when leaving the house.
 - Don't make a big thing about you leaving. Do it in a calm way.
 - Create a leaving ritual:
-  1. Make them relax in their crate.
-  2. Give a treat and say bye.
-  3. Leave the room.
+	1. Make them relax in their crate.
+	2. Give a treat and say bye.
+	3. Leave the room.
 - Do small approximations. Leave the room, then the house for a few moments, ... Go gradually. First minutes, then hours!
 - Try hard to create a positive association and be confident with being alone.
 
@@ -55,8 +55,8 @@
 - Add music to your training sessions to get it associated with positive rewards.
 - Train before eating so the rewards have more value and they are [more interested in the tricks](https://youtu.be/knYNa0U5QZU).
 - Movement builds drive. Be energetic in the training session.
-  - Use a soft voice to stabilize a behavior instead of repeating the command or using stay. Break orders with a release cue like OK.
-  - To increase dog interest in training, throw treats to get them more energized!
+	- Use a soft voice to stabilize a behavior instead of repeating the command or using stay. Break orders with a release cue like OK.
+	- To increase dog interest in training, throw treats to get them more energized!
 - If you find your dog isn't listening perfectly to an old cue, one strategy for dealing with that is to change the cue and work on reinforcing the new cue more carefully. To transfer a cue, give your _new_ cue then immediately follow it with the old cue and reward when the dog performs the behavior.
 - You can speed up a trick by training it with toys. Also, you can add tricks in between "drop it" and "get it" to reinforce them.
 - Once the behavior is established, start to reinforce intermittently.
@@ -94,7 +94,7 @@
 - Work on basic exercises (e.g: [calling your dog when you know it's going to come](https://www.youtube.com/watch?v=SVJe2VgoYV4), [making them go through your legs](https://youtu.be/jdbZErtB9Ok), ...).
 - The key to a great recall is to [counter-condition the dog so it remains calm under all conditions](https://youtu.be/6uTgSr0acBo). Condition the dog to be relaxed around wildlife and pay attention to you.
 - Give your dog access to what they want when they come back to you ([Premack Principle](https://www.akc.org/expert-advice/training/what-is-the-premack-principle-in-dog-training/)). If that's not an option, try to give them a great reward (or a combination like praise, food, petting and vocal inflection).
-  - Don't call your dog just to end his fun. If you do this it decreases the chance he/she will want to come back to you when called. Instead, recall often and treat without putting on the lead or ending the fun.
+	- Don't call your dog just to end his fun. If you do this it decreases the chance he/she will want to come back to you when called. Instead, recall often and treat without putting on the lead or ending the fun.
 - Don't repeat the cue many times. Recall should be 100% reliable.
 - Try not to go towards your dog when working on recall.
 - Clap your hands while shouting your recall word in an excited, hyperactive voice.

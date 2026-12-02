@@ -4,29 +4,29 @@
 
 - Metrics are how we express how a company turns its inputs into outputs — how the company creates, captures, transforms, spends, and distributes value.
 - Focus on 3 to 5 metrics. You may also want to consider counter-metrics (or pairing metrics) that keep you from [over-rotating on a singular metric](https://www.dataliftoff.com/wp-content/uploads/2022/10/tennis_balls-1536x2048.jpeg).
-  - [Design **north star metrics that capture value to the customer** rather than value to your organization](https://roundup.getdbt.com/p/the-perfect-north-star-metric). Beware, optimizing against a single north star metric is like looking exclusively at the score to get insight into how to win the game.
+	- [Design **north star metrics that capture value to the customer** rather than value to your organization](https://roundup.getdbt.com/p/the-perfect-north-star-metric). Beware, optimizing against a single north star metric is like looking exclusively at the score to get insight into how to win the game.
 - Common understanding of a metric matters more than the metric's precision. That understanding requires some standardization (names, time spans, ...) and that needs [[Coordination]].
-  - Teams need to cooperate when defining metrics.
+	- Teams need to cooperate when defining metrics.
 - Rely on the SMART framework (Specific, Measurable, Achievable, Results-Oriented, Targeted).
-  - Pick the simplest metric that works for you. Metrics definitions should be as easy as a tooltip away to find.
+	- Pick the simplest metric that works for you. Metrics definitions should be as easy as a tooltip away to find.
 - [Metrics are a tool, but not the destination](https://breakingpoint.substack.com/p/you-have-too-many-metrics)! You want to use the fewest metrics possible to cover all the fundamentals of your business.
-  - Pick a metric you want to improve or affect!
+	- Pick a metric you want to improve or affect!
 - [[Organizations]] need three things related to metrics:
-  1. A [[Metrics|process for defining metrics]].
-  2. A single source of truth for the metrics.
-  3. A way to get metrics to all systems.
+	1. A [[Metrics|process for defining metrics]].
+	2. A single source of truth for the metrics.
+	3. A way to get metrics to all systems.
 - Product metrics allow measuring product progress and creating alignment in an outcome-oriented way. There are many product frameworks available to help us think about the right key things to track. Think about **[product metrics that matter](https://uxdesign.cc/product-metrics-that-matter-951b9e4d4eca)** for you.
 - Push a [[Culture|culture]] of metrics and goals as a source of [[Learning|learning]], not promotions or success delegation.
 - Vanity metrics are surface-level metrics. They're often large measures, like number of downloads, that impress others. **Clarity metrics** are operational metrics, like the number of minutes a day your product actually gets used or how long it took for a user to get service. These are the hidden gears that drive growth.
 - [Factors that are easiest to measure or most visible are the ones that get the most attention and might not be the most important ones](https://wiki.c2.com/?SovietShoeFactoryPrinciple).
 - [When people are pressured to meet a target value there are three ways they can proceed](https://www.goodreads.com/book/show/63859):
-  1. They can work to improve the system.
-  2. They can distort the system.
-  3. Or they can distort the data.
+	1. They can work to improve the system.
+	2. They can distort the system.
+	3. Or they can distort the data.
 - [Every metric you use should have an Operational Definition](https://twitter.com/ejames_c/status/1732621626259484953).
-  1. A criterion — the thing you want to measure.
-  2. Test procedure — how will you measure the thing?
-  3. Decision rule — how will you decide if the thing you're measuring should be included in the count?
+	1. A criterion — the thing you want to measure.
+	2. Test procedure — how will you measure the thing?
+	3. Decision rule — how will you decide if the thing you're measuring should be included in the count?
 - A process is predictable if it just contains [[Routine|routine]] variation. It is unpredictable if it contains both routine and special variation. You can only improve a process if you first make it predictable.
 - Metrics should help form a working causal model of the business you're in so you know what interventions you can make and can predict the consequences.
 - A metric set should map to a [[Theory of Change|theory of change]]: input, output, outcome, impact.
@@ -43,7 +43,7 @@ Remember that there are no objectively right answers. [There is no correct win r
 ### [North Star Metric Design](https://roundup.getdbt.com/p/the-perfect-north-star-metric)
 
 - Define your customer [jobs to be done](https://hbr.org/2016/09/know-your-customers-jobs-to-be-done) and measure all of the ways this shows up in your product.
-  - Measure more than one kind of activity if there's more than one job to be done.
+	- Measure more than one kind of activity if there's more than one job to be done.
 - Decide how often you expect to see these activities from your customer when your product is fully utilized. You aren't measuring velocity of activity based on how fast you want your business to move and iterate, you're focusing on how often your customer is getting value.
 - Test your assumptions. Is your resulting metric explainable and predictable? Is it **easy** to communicate who you're building for and what problems you're solving, and is it **easy** to trace work being done in the company to positive customer outcomes?
 
@@ -52,10 +52,10 @@ Remember that there are no objectively right answers. [There is no correct win r
 - Metrics before Strategy. Your metrics are a reflection of your strategy. They help answer, is the strategy working? Metrics without strategy is looking at a bunch of random numbers. Define the strategy before you define your metrics.
 - Definition Is More Important Than A Dashboard. People focus on "building a dashboard." Much more important is choosing which metrics are important and defining those metrics well. Defining is more complicated than people think... There are many ways to define a retention metric depending on your product. Your dashboard is a method to communicate your metrics, which is important, but useless if you choose and define them poorly.
 - Outputs vs Inputs. Most metrics like a retention metric or revenue metric are output metrics. These are metrics you should monitor. Giving output metrics to teams as [[goals]] can be dangerous. They need to break them down into input metrics to make them actionable.
-  - Output metrics represent results and input metrics represent actions.
-  - When output metrics are given as goals, teams can often focus on the wrong inputs or thrash between inputs.
+	- Output metrics represent results and input metrics represent actions.
+	- When output metrics are given as goals, teams can often focus on the wrong inputs or thrash between inputs.
 - Focus on usage first (not revenue first). This is the most common version of outputs vs inputs. Usage creates revenue, revenue does not create usage. As a result, the most important metrics in terms of creating growth are not your revenue metrics, they are your usage metrics.
-  - On a similar note, there are leading and lagging indicators. Leading indicators are usually input metrics and are harder to measure. Lagging indicators are usually output metrics and easy to measure.
+	- On a similar note, there are leading and lagging indicators. Leading indicators are usually input metrics and are harder to measure. Lagging indicators are usually output metrics and easy to measure.
 - Mixing Up Retention and Engagement. Retention and engagement are not the same things. Retention is binary. It answers the question, was this person active within my defined time period? Yes or no. Engagement is depth. It answers the question, how active were they within the defined time period? 0→N. Engagement is one of three major inputs into driving retention.
 - Customers vs Users. A customer and a user are not the same thing in most business models. A customer is defined as the person/group that is paying you. A user is a person using the product.
 - In subscription products, oftentimes there are multiple users associated with a single customer. Or people are users before they are a customer. You need to separate the definition and language between these two things for teams to clearly act on them.
@@ -88,9 +88,9 @@ As you evaluate potential metrics, make sure the proxy metric:
 A metric tree is a logical representation of a business's growth model in a graph form. It's a simplified representation of how inputs flow into outputs. The [metric tree concept is really a way of expressing a causal model of how a business works](https://sqlpatterns.com/p/debugging-your-business-with-data)!
 
 - Metric trees are composed of:
-  - Output metrics
-  - Input metrics
-  - Relationships amongst them. Output Metrics track the performance of key business processes while Input Metrics are the knobs and levers that allow you to manipulate the Output Metrics.
+	- Output metrics
+	- Input metrics
+	- Relationships amongst them. Output Metrics track the performance of key business processes while Input Metrics are the knobs and levers that allow you to manipulate the Output Metrics.
 - [Start from the top metric you care about (the north star metric)](https://sqlpatterns.com/p/designing-metrics-trees).
 - Gather a list of all the metrics your business measures.
 - Standardize metrics before you build the metrics tree.

@@ -6,7 +6,7 @@
 - [Going for a walk has lots of benefits](https://www.betterhealth.vic.gov.au/health/healthyliving/walking-for-good-health). Around 30 minutes a day on most days of the week is a great way to improve or maintain your overall health.
 - [Having more muscle mass will increase your metabolic rate and help you stay lean longer](https://youtu.be/IX7MZrgIycw). Or perhaps [it doesn't](https://www.youtube.com/watch?v=vSSkDos2hzo)!
 - Lifting weights makes you stronger and healthier, improves your posture, makes you less injury-prone, and strengthens your bones.
-  - If you train for strength, rest for at least 4 minutes before doing another set to maximize recovery.
+	- If you train for strength, rest for at least 4 minutes before doing another set to maximize recovery.
 - Cardio helps stabilize hormone levels, improves endurance and recovery, helps the body fuel calories away from the fat cells and into the muscle, helps with weight maintenance, generally keeps you healthy, and finally burns calories.
 - For fat loss, HIIT is better than cardio.
 - Static stretching (any stretching done in place, holding for X number of seconds) should never be done before exercise. Instead, perform active movements simulating the exercise you are about to perform.

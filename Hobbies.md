@@ -15,9 +15,9 @@
 - Small-scale [[Gardening]]
 - Playing around with [[Artificial Intelligence Models]]
 - Exploring cities and judging them by 3 factors:
-  - Number of people in a rush
-  - Pigeons QoL
-  - Taxi car brands
+	- Number of people in a rush
+	- Pigeons QoL
+	- Taxi car brands
 
 ## Resources
 
