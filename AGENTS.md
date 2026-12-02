@@ -1,6 +1,6 @@
 # Rules
 
-These are my home grown interlinked set of atomic notes.
+Home grown and bottom up interlinked set of atomic notes.
 
 ## Notes
 
