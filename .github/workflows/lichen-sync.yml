@@ -1,0 +1,45 @@
+name: Sync Handbook to Lichen
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview changes without publishing
+        type: boolean
+        default: true
+
+concurrency:
+  group: lichen-handbook
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    if: github.repository == 'davidgasquez/handbook' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --ignore-scripts --prefix .github/lichen
+      - name: Sync the current main branch
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          LICHEN_APP_PASSWORD: ${{ secrets.LICHEN_APP_PASSWORD }}
+        run: |
+          if [[ "$DRY_RUN" == true ]]; then
+            node .github/lichen/sync.mjs
+          else
+            node .github/lichen/sync.mjs --publish
+          fi

@@ -1,0 +1,8 @@
+{
+  "name": "handbook-lichen-sync",
+  "private": true,
+  "dependencies": {
+    "@atcute/tid": "1.1.4",
+    "@lichen-wiki/client": "0.5.0"
+  }
+}
