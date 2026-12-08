@@ -23,7 +23,7 @@ Just having a theme in your mind will change the way you think. You'll notice pa
 
 [The goal is to continually make some progress on areas of your life that are important but not urgent](https://news.ycombinator.com/item?id=25582580). The things you want to focus on are the trend lines. Don't obsess on the results of specific projects/[[Goals]]. Are your trend lines moving in the right direction?
 
-You don't need to limit themes to yourself. They can be applied to other things like trips, [[Relationships]], places, ...
+You don't need to limit themes to yourself. They can be applied to other things like [[Traveling|trips]], [[Relationships]], places, ...
 
 ## House Themes
 

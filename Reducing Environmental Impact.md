@@ -4,7 +4,7 @@
 - Eat locally to reduce costs of transportation.
 - Invest in new tech. Tech will be able to create new solutions (and new problems too).
 - Use renewable energy. Donate to renewable energy projects.
-- Insulate your house.
+- Insulate your [[House|house]].
 - [Use GMOs](https://www.bio.org/blogs/gmos-have-benefits-environment).
 - [Vote with your wallet by buying environmentally conscious products from environmentally conscious](https://youtu.be/yiw6_JakZFc) and, if possible, local companies.
 - Opt for long-lasting products over ones you will have to replace quickly.

@@ -87,7 +87,7 @@ A few personal random ideas. A multitude of bad ideas is necessary for one good 
 - Distillation. Deeply digesting ideas, and putting them together into a framework of thinking.
 	- Made by a small number of people with a strong vision and a deep investment in the article.
 - Publication.
-	- Should have different resolutions. E.g: Blog post for the general public, article for the scientific community, paper for the raw idea.
+	- Should have different resolutions. E.g: [[Blogging|Blog post]] for the general public, article for the scientific community, paper for the raw idea.
 
 ### City Discovery
 
