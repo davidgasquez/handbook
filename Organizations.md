@@ -7,6 +7,7 @@
 	- Make things composable (e.g: Unix).
 	- Make processes [[Idempotence|idempotent]] and [[Automation|automated]].
 	- [Put mechanisms in place that enable the organization to learn and adapt](https://www.remyevard.com/posts/2021/11/30/healthy-organizations.html).
+	- [The limiting factor of software engineering has never been code production. It is complexity management](https://x.com/__tinygrad__/status/2082122330051129766).
 - _Culture, Coordination, and Capital_ are the foundation of your ability to have an impact on your mission.
 - Every company is a process, and processes may be decomposed into multiple smaller processes. Each process you look at will have outputs that you care about and inputs that you must discover.
 - A company may be looked at as a combination of 3 things:
