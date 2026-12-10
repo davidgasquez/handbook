@@ -42,6 +42,7 @@ A programmer should know [lots](http://programmer.97things.oreilly.com/wiki/inde
 		- [Expose phases in the execution path that can either observe or change state](https://x.com/badlogicgames/status/2051400918852063645).
 	- Use [[Conceptual Compression]]. [Collapse complexity into the smallest yet most powerful abstraction that enables the outcome](https://www.amplifypartners.com/blog-posts/the-primitive-is-the-product).
 		- Balance expressivity with simplicity.
+			- [A narrower language or interface can make behavior easier to predict](https://cafebedouin.org/2021/04/07/constraints-liberate-liberties-constrain/).
 		- Opinionated enough to be productive, extensible enough for others to compose new workflows.
 	- In agent-first products, features can become a liability by expanding the decision space, edge cases, ambiguity, and failure modes. Ask "What capability should others build upon?" before "What feature should we build next?"
 	- Keep [one level of abstraction per method](https://ptgmedia.pearsoncmg.com/images/9780134769042/samplepages/013476904X.pdf).
@@ -53,7 +54,7 @@ A programmer should know [lots](http://programmer.97things.oreilly.com/wiki/inde
 	- Writing program code is a good way of debugging your thinking.
 	- [You can edit a bad page, but you can't edit a blank one.](https://addyosmani.com/blog/21-lessons/)
 	- Apply small improvements at each iteration. Running the program will make it more resilient and robust as more errors get fixed.
-	- Premature optimization is the root of all evil. Abstraction is a form of optimization and shouldn't be done before the space has been properly explored to know what abstractions should be built. Standardization is a form of optimization and shouldn't be proposed until there's a body of evidence to support what's being standardized.
+	- [Premature optimization](https://cafebedouin.org/2021/04/07/constraints-liberate-liberties-constrain/) is the root of all evil. Abstraction is a form of optimization and shouldn't be done before the space has been properly explored to know what abstractions should be built. Standardization is a form of optimization and shouldn't be proposed until there's a body of evidence to support what's being standardized.
 		- [Increased efficiency can sometimes, counterintuitively, lead to worse outcomes](https://sohl-dickstein.github.io/2022/11/06/strong-Goodhart.html).
 		- You should be able to "punch through" your abstraction layer and get to the code behind it in cases you need that.
 	- Sometimes you have to stop sharpening the saw, and just start cutting.
@@ -119,6 +120,7 @@ A programmer should know [lots](http://programmer.97things.oreilly.com/wiki/inde
 	- The best way to understand something is to break it. The second-best way is to rewrite it from scratch without using any external libraries.
 - **Make APIs boring**.
 	- [Designing APIs is a balance between familiarity and flexibility](https://www.seangoedecke.com/good-api-design/).
+	- [Give each caller only the permissions its task requires](https://cafebedouin.org/2021/04/07/constraints-liberate-liberties-constrain/).
 	- Don't break userspace.
 	- The success of an API depends entirely on the product or service it enables.
 	- Your API should support simple API keys for authentication, because many of your users will not be professional engineers.

@@ -16,6 +16,7 @@ Decision-making is the process we use to identify and choose alternatives, produ
 - Set a default decision and work from there.
 - Realize that the possibility space is much bigger than you initially think. Take some distance and see the decision through different lenses. The bottleneck to doing something is often knowing that it's even an option.
 - How undoable is a decision? If an idea is fully undoable, make it as quickly as you can. When a decision is something that you can't take back, then it's worth really, really understanding. **Aim for preserving optionality**.
+	- [Choose limits that make later decisions clearer](https://cafebedouin.org/2021/04/07/constraints-liberate-liberties-constrain/). Use your [[Values]] to decide which options to close and [[Habits]] to settle choices that recur.
 	- Sometimes it is good to think like a triage nurse — if you spend too long per patient, you hurt many.
 - To maximize your long-term happiness, prioritize the projects you'd most regret not having pursued by the time you're old and looking back at your life.
 - Gather all the information you can. Then, schedule [[time]] to think deeply about it. Brain-dump your thoughts on the problem - what's going wrong, why is it inefficient? Try to understand it in as much detail as possible.
