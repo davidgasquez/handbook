@@ -47,6 +47,9 @@
 	- Cheap, accessible means of conflict resolution.
 	- Self-determination.
 - There are many [coordination mechanisms](https://web.archive.org/web/20260512190429/https://coordinationmechanisms.gitcoin.co/). Choose the appropriate one for your situation.
+- [Mutual coordination](https://wiki.p2pfoundation.net/Category:Mutual_Coordination) ([[Emergence|stigmergy]]) lets peers coordinate through open, shared signals of what is needed, without central planning or [[Politics#Markets|market]] pricing.
+	- [Accounting is a coordination grammar](https://www.cambridge.org/core/journals/finance-and-society/article/protocols-for-postcapitalist-finance-a-reply/9EB5FA737F66F96E201F9E36039DB90E): shared ledgers let groups coordinate physical and knowledge work around chosen [[Values|values]] instead of only private profit, avoiding both top-down decree and endless deliberation.
+- [Commitment pooling](https://willruddick.substack.com/p/the-protocol-beneath-the-tools) relocalizes trust when institutions fray by combining four [[Mechanism Design|primitives]]—curation, valuation, limitation, and exchange—so communities can coordinate work and resources even without cash.
 - [There is no such thing as a structureless group](https://www.jofreeman.com/joreen/tyranny.htm).
 	- We are individuals, with different talents, predispositions, and backgrounds.
 	- The idea of "structurelessness" does not prevent the formation of informal structures, it becomes a way of masking power.
