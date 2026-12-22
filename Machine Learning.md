@@ -37,6 +37,8 @@ These points are expanded with more details in courses like [Made With ML](https
 	- When real traces are scarce, bootstrap synthetic queries across task, persona, and request-type dimensions. Generate each scenario separately, discard unrealistic examples, and prefer real usage data.
 - [Evals are fundamentally "data science"](https://youtu.be/lA4MfpgF91Y). **Look at your data**, conduct experiments and measure where appropriate, and iterate metrics and approaches.
 - Pick the right evaluator: code-based assertions for deterministic failures; LLM-as-judge for subjective ones. Keep labels binary (PASS/FAIL) with human critiques. Partition data so the judge cannot memorize answers; validate the judge against human labels (TPR/TNR) before trusting it.
+	- Let the judge abstain. Track [Insufficient Evidence and Not Applicable](https://x.com/sahkho/status/2131060521080168802) separately from passes and failures.
+	- Compare the judge's labels with human labels and [read every disagreement manually](https://x.com/sahkho/status/2131060524104249508). Rerun the examples as you revise the rubric, then test it on fresh cases.
 - Run evals in CI/CD and keep monitoring with production data.
 	- Spot-checking only the case you fixed misses regressions. ["Sometimes prompt changes have unintended consequences on other parts of the system"](https://www.notion.com/a-new-shape-for-work). Write down the tasks and judging criteria, then rerun them all.
 	- [Analyze → measure → improve → automate → repeat](https://newsletter.pragmaticengineer.com/p/evals).
