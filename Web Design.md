@@ -55,6 +55,10 @@ Some ~spells~ styles I like.
 - [Monospace Web](https://owickstrom.github.io/the-monospace-web/)
 - [Tufte](https://github.com/edwardtufte/tufte-css)
 
+#### Designs I Like
+
+- [Blood Lang](https://blood-lang.org/bgrep)
+
 ## Agent Skills
 
 - [Impeccable Design Skills](https://github.com/pbakaus/impeccable)
