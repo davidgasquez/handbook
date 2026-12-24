@@ -54,7 +54,23 @@
 	- [Multitasking Test](https://www.arealme.com/multitasking-test)
 	- [Meten](https://meten.app/)
 	- [Wiki Races](https://www.thewikigamedaily.com/)
-	- Real life skill games like sending a bottle cap as close as possible to the edge of the table
+	- Real life skill games
+		- Send a bottle cap as close as possible to the edge of the table
+		- Stop a timer at 7 seconds
+		- Cut exactly 1 m of string, pour exactly 100 ml of water, or scoop up exactly 50 grains of rice in one go.
+		- Draw a 37° angle or a 10 cm line freehand.
+		- Estimate the weight of an unfamiliar object.
+		- Close your eyes and rotate exactly 360°.
+		- The kilogram. Gather household objects that weigh exactly 1 kg in total.
+		- Spin a coin for as long as possible.
+		- Throw playing cards into a bowl.
+		- Transfer grains of rice between bowls one at a time using chopsticks.
+		- Name as many countries as possible in 30 seconds.
+		- Identify household objects by touch alone.
+		- Indoor curling. Slide a sock as close as possible to a target.
+		- The backwards autograph. Write your name in mirror writing as fast as you can while keeping it legible.
+		- Competitive blinking. Blink as many times as possible in 10 seconds. Count the blinks in slow motion.
+		- The blind portrait. Draw a clock face with your eyes closed. Score how close each number is to its correct angle.
 - [Jackbox Party Games](https://jackbox.tv/)
 - [Sloppy Forgeries](https://playfulsystems.com/sloppy-forgeries/)
 
