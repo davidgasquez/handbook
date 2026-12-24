@@ -44,7 +44,9 @@
 - Fun Skill Based Minigames
 	- [Dialed Sound](https://dialed.gg/sound)
 	- [Eyeball](https://eyeball.rory.codes/)
+	- [Draw a Perfect Circle](https://neal.fun/perfect-circle/)
 	- [Human Benchmark Aim Trainer](https://humanbenchmark.com/tests/aim)
+	- [Human Benchmark Chimpanzee Test](https://humanbenchmark.com/tests/chimp)
 	- [Human Benchmark Reaction Time](https://humanbenchmark.com/tests/reactiontime)
 	- [Kuku Kube](https://rpg.kuku-kube.com/)
 	- [Got Rhythm](https://www.concerthotels.com/got-rhythm)
