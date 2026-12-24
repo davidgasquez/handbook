@@ -71,6 +71,13 @@
 		- The backwards autograph. Write your name in mirror writing as fast as you can while keeping it legible.
 		- Competitive blinking. Blink as many times as possible in 10 seconds. Count the blinks in slow motion.
 		- The blind portrait. Draw a clock face with your eyes closed. Score how close each number is to its correct angle.
+	- Team skill games
+		- Synchronized stopwatch. Everyone starts their timer at the same time and tries to stop at 15 seconds without looking.
+		- Mind meld. Two teammates each say a random word at the same time. On each round, both say a word that connects the previous two. Fewest rounds to say the same word wins.
+		- Hive mind. Give everyone the same 10 prompts (e.g. "a yellow thing", "a country in Africa"). Teammates write answers independently. The team with the most matches wins.
+		- Silent sorting. Line up by birthday, shoe size or distance from your birthplace without speaking or writing.
+		- Human photocopier. Show the first player on each team the same drawing. Each player redraws it from memory and passes only their copy to the next teammate. Compare both teams' final drawings to the original.
+		- Card sorting. Each team splits a shuffled deck into red and black piles. The fastest team with no mistakes wins.
 - [Jackbox Party Games](https://jackbox.tv/)
 - [Sloppy Forgeries](https://playfulsystems.com/sloppy-forgeries/)
 
