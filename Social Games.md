@@ -78,6 +78,12 @@
 		- Silent sorting. Line up by birthday, shoe size or distance from your birthplace without speaking or writing.
 		- Human photocopier. Show the first player on each team the same drawing. Each player redraws it from memory and passes only their copy to the next teammate. Compare both teams' final drawings to the original.
 		- Card sorting. Each team splits a shuffled deck into red and black piles. The fastest team with no mistakes wins.
+- DIY Fibbage. Take turns making up trivia questions about yourselves or the group (e.g. "Why did we leave the party early?").
+	- The host writes down the truth. Everyone else secretly submits a plausible lie.
+	- The host shuffles the answers and reads them aloud. Everyone else votes for the truth.
+	- Score 2 points for guessing the truth and 1 point for each person who picks your lie.
+- DIY The Poll Mine. Everyone secretly ranks their top three picks (e.g. "Who would survive longest on a desert island?"). The host tallies 3, 2, and 1 points. Teams take turns guessing the group’s top three, scoring 1 point per hit.
+- DIY Drawful. Draw a secret prompt. Everyone else submits a fake title, then votes for the real one. Score 2 points for guessing right and 1 per vote for your title.
 - [Jackbox Party Games](https://jackbox.tv/)
 - [Sloppy Forgeries](https://playfulsystems.com/sloppy-forgeries/)
 
