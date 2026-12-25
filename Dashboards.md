@@ -8,7 +8,7 @@
 	- Answer three specific questions: [How, What, How](https://youtu.be/g2-dkJkZjiI)?
 		- Who owns the decision, and what changes when the result goes up, down, stays flat, or is uncertain? If the action never changes, don't build the dashboard.
 - Strive to create dashboards that are either standalone or include links to provide the relevant context. Without meaning, data is just digits.
-	- Ideally, push visualizations to the tools that have the context (e.g. a chart in a [[Slack]] message, a chart in a Jira ticket, a chart in HubSpot, etc).
+	- Ideally, push visualizations to the tools that have the context (e.g., a chart in a [[Slack]] message, a chart in a Jira ticket, a chart in HubSpot, etc).
 - [Make your charts professional](https://web.archive.org/web/20251230160154/https://bsky.app/profile/peck.phd/post/3lbfgjdnvy22k). [[Data Visualization]] is important.
 - [Add all the possible context into the dashboard](https://www.youtube.com/watch?v=Kub2bXrKmOE):
 	- Instructions.

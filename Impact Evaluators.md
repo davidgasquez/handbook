@@ -8,7 +8,7 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- Avoid [counterfeit counterfactuals](https://openknowledge.worldbank.org/entities/publication/ebbe3565-69ff-5fe2-b65d-11329cf45293): before/after comparisons and funded-vs-unfunded comparisons often confuse impact with time trends or selection bias.
 	- Impact Evaluators should make the comparison class explicit.
 - The goal is to **create a system with strong [[Incentives]] for people/teams to work on valuable, uncertain things** by distributing a reward according to the demonstrable impact.
-- Impact Evaluators work well on concrete areas you can turn into easily measurable metrics. Impact Evaluators are powerful and will overfit. When the goal is not well aligned, they can be harmful. E.g: Bitcoin increasing the energy consumption of the planet. **Impact Evaluators can become Externalities Maximizers**.
+- Impact Evaluators work well on concrete areas you can turn into easily measurable metrics. Impact Evaluators are powerful and will overfit. When the goal is not well aligned, they can be harmful. E.g., Bitcoin increasing the energy consumption of the planet. **Impact Evaluators can become Externalities Maximizers**.
 - **Start local and iterate**.
 	- Begin with small communities with their own [[Metrics]] and evaluation criteria.
 	- Retrospective funding may be easier, but [rigorous impact evaluation is usually strongest when designed prospectively](https://openknowledge.worldbank.org/entities/publication/ebbe3565-69ff-5fe2-b65d-11329cf45293): define success upfront, collect baselines, and align evaluation to rollout rules.
@@ -16,7 +16,7 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- Each community understands its context better than outsiders ([seeing like a state blinds you to local realities](https://slatestarcodex.com/2017/03/16/book-review-seeing-like-a-state/)).
 	- Multiple local experiments surface patterns for higher-level abstractions.
 	- Impact evaluation should be done by the community at the local level.
-		- E.g: "Developers" in OSO filter for GitHub accounts with more than 5 commits. Communities might or might not align with that metric.
+		- E.g., "Developers" in OSO filter for GitHub accounts with more than 5 commits. Communities might or might not align with that metric.
 		- [In practice, it might be very different](https://openknowledge.worldbank.org/entities/publication/ebbe3565-69ff-5fe2-b65d-11329cf45293).
 	- Focus on positive-sum games and mechanisms.
 	- Small groups enable iterated games that reward trust and penalize defection. Reduced size reduces friction.
@@ -38,7 +38,7 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 		- Feedback loop with the errors of the previous round.
 	- Design a democratic control that reacts to feedback.
 	- Allow people to express themselves as much as they want.
-	- E.g: an expert can give very precise feedback/knowledge/weights to a set of projects, while a community member can give more general feedback.
+	- E.g., an expert can give very precise feedback/knowledge/weights to a set of projects, while a community member can give more general feedback.
 	- Which algorithm is the best at assigning weights is not the best question.
 		- What would you change about the algorithm?
 		- What would you change about the process?
@@ -51,15 +51,15 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- Fewer parameters mean more resistance to corruption and overfit and more people engaging.
 	- Fix rules to keep things simple and easy to play. Opinionated framework with sane defaults!
 	- Demonstrably fair and impartial to all participants (open source and publicly verifiable execution), with no hidden biases or privileged interests.
-	- Don't write specific people or outcomes into the mechanism (e.g: using multiple accounts).
+	- Don't write specific people or outcomes into the mechanism (e.g., using multiple accounts).
 - **Build anti-Goodhart resilience**.
 	- Any metric used for decisions [becomes subject to gaming pressures](https://en.wikipedia.org/wiki/Campbell%27s_law).
 	- Design for [[Evolution|evolution]]:
 		- Run multiple evaluation algorithms in parallel and let humans choose.
 		- Use exploration/exploitation trade-offs (like multi-armed bandits) to test new metrics.
 		- Make the meta-layer for evaluating evaluators explicit.
-	- For areas/ecosystems with a continuous and evaluable output (e.g: "better path finding algorithm", "ROC AUC of X", ...), follow Bittensor model.
-	- The easier to verify the solution is (e.g: verify a program passes the test vs verify the experiment replicates), the less human judgment is needed, the less Goodhart's Law applies.
+	- For areas/ecosystems with a continuous and evaluable output (e.g., "better path finding algorithm", "ROC AUC of X", ...), follow Bittensor model.
+	- The easier to verify the solution is (e.g., verify a program passes the test vs verify the experiment replicates), the less human judgment is needed, the less Goodhart's Law applies.
 	- If the domain of the IE is sortable and differentiable, it can be seen as pure optimization and doesn't require humans' subjective evaluation.
 - **Collusion resistance**.
 	- Any mechanism helping under-coordinated parties will also help [over-coordinated parties extract value](https://vitalik.eth.limo/general/2019/04/03/collusion.html). Countermeasures include:
@@ -83,7 +83,7 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- Goal is evolutionary impact evaluation so people who are good, thrive.
 	- To create a permissionless way for projects to participate, staking is a solution.
 	- Fix a data structure (API) for each layer so they can compose (graph, weight vector).
-		- E.g: [[Deep Funding]] problem data structure is a graph. Weights are a vector/dict, ...
+		- E.g., [[Deep Funding]] problem data structure is a graph. Weights are a vector/dict, ...
 - **Embrace plurality over perfection**.
 	- [No single mechanism can satisfy all desirable properties](https://en.wikipedia.org/wiki/Arrow%27s_impossibility_theorem) (efficiency, fairness, incentive compatibility, budget balance). Different contexts need different trade-offs.
 	- There will be no "stable state". Whenever you fix an evaluation, some group has an incentive to abuse or break it again and feast on the wreckage.
@@ -93,12 +93,12 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 		- Individual Rationality: Ensuring that every participant has a non-negative utility (or at least no worse off) by participating in the mechanism.
 		- Budget Balance: The mechanism generates sufficient revenue to cover its costs or payouts, without running a net deficit.
 	- If you do something with a large "impact" and I do something with less "impact". It's clear you deserve more. How much more is debatable. Depends on the goals of the organizers!
-	- In most of the mechanisms working nowadays (e.g: [[Deep Funding]]), there are arbitrary decisions that affect the allocation.
+	- In most of the mechanisms working nowadays (e.g., [[Deep Funding]]), there are arbitrary decisions that affect the allocation.
 		- Small rules might have a disproportionate impact.
 - **Legible Impact Attribution**. Make contributions and their value visible.
 	- [Transform vague notions of "alignment" into measurable criteria](https://vitalik.eth.limo/general/2024/09/28/alignment.html) that projects can compete on.
 	- Designing Impact Evaluators has the side effect of making impact more legible, decomposed into specific properties, which can be represented by specific metrics.
-	- Do more to make different aspects of alignment legible, while not centralizing in one single "watcher" (e.g: L2BEAT, ...).
+	- Do more to make different aspects of alignment legible, while not centralizing in one single "watcher" (e.g., L2BEAT, ...).
 	- Let projects compete on measurable criteria rather than connections.
 	- Create separation of evaluations through multiple independent "dashboard organizations".
 	- Take into account that projects have a [marginal utility function](https://youtu.be/jWivz6KidkI).
@@ -140,7 +140,7 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 
 ### Meta-Evaluation
 
-- In the digital world, we can apply several techniques to the same input and evaluate the potential impacts. E.g: Simulate different voting systems and see which one fits the best with the current views. This is a case for the system to **have a meta-evaluation mechanism that acts as a layer for humans to express preferences**.
+- In the digital world, we can apply several techniques to the same input and evaluate the potential impacts. E.g., Simulate different voting systems and see which one fits the best with the current views. This is a case for the system to **have a meta-evaluation mechanism that acts as a layer for humans to express preferences**.
 - **Make evaluation infrastructure permissionless**. Just as anyone can fork code, anyone should be able to fork evaluation criteria. This prevents capture and enables innovation.
 	- Anyone should be able to [fork the evaluation system with their own criteria](https://vitalik.eth.limo/general/2024/09/28/alignment.html), preventing capture and enabling experimentation.
 - [IEs are the scientific method in disguise, like AI evals](https://eugeneyan.com/writing/eval-process/).
@@ -149,8 +149,8 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- IEs will have to do some sort of "error analysis". [Is the most important activity in LLM evals](https://hamel.dev/blog/posts/evals-faq/#q-why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed). Error analysis helps you decide what evals to write in the first place. It allows you to identify failure modes unique to your application and data.
 - **Reduce cognitive load for humans**. Let [algorithms handle scale while humans set direction and audit results](https://vitalik.eth.limo/general/2025/02/28/aihumans.html).
 	- Use humans for sensing qualitative properties, machines for bookkeeping and preserve legitimacy by letting people choose/vote on the preferred evaluation mechanism.
-- Making it so people don't have to do something is cool. Making it so people can't do that thing is bad. E.g: time-saving tools like AI are great but humans should be able to jump in if they want!
-	- If people don't want to have their "time saved", they should have the freedom to express themselves. E.g: offer pairwise comparisons by default but let people expand on feedback or send large project reviews.
+- Making it so people don't have to do something is cool. Making it so people can't do that thing is bad. E.g., time-saving tools like AI are great but humans should be able to jump in if they want!
+	- If people don't want to have their "time saved", they should have the freedom to express themselves. E.g., offer pairwise comparisons by default but let people expand on feedback or send large project reviews.
 	- Information gathering is messy and noisy. It's hard to get a clear picture of what people think. Let people express themselves as much as they want.
 - The more humans get involved, the messier (papers, ... academia). You cannot get away from humans in most problems.
 - **Verify the evaluation is actually better than the baseline**.
@@ -158,11 +158,11 @@ It's hard to do [[Public Goods Funding]], open-source software, research, etc. t
 	- Compare alternatives on cost-effectiveness, not just raw impact.
 	- The meta-layer can help compose and evaluate mechanisms. How do we know mechanism B is better than A? Or even better than A + B, how do we evolve things?
 	- Is the evaluation/reward better than a centralized/simpler alternative?
-		- E.g: on tabular clinical prediction datasets, standard logistic regression was found to be on par with deep recurrent models.
+		- E.g., on tabular clinical prediction datasets, standard logistic regression was found to be on par with deep recurrent models.
 	- People only reveal their true opinions after seeing the result (you need to show people something and iterate based on their reactions in order to build something they actually want).
 - **Exploration vs Exploitation**. IEs are optimization processes that tend to exploit (more impact, more reward). This ends up with a monopoly (100% exploit). You probably want to always have some exploration.
 - [IEs need to show how the solution is produced by the interactions of people each of whom possesses only partial knowledge](https://news.ycombinator.com/item?id=44232461).
-- Set a consensus over which meta-mechanism is used to evaluate weights (e.g: Brier Score). Judge/rank mechanisms/models solely on their performance against the rigorous pre-built eval set. No subjective opinions. Just a leaderboard of the most aligned weight distributions.
+- Set a consensus over which meta-mechanism is used to evaluate weights (e.g., Brier Score). Judge/rank mechanisms/models solely on their performance against the rigorous pre-built eval set. No subjective opinions. Just a leaderboard of the most aligned weight distributions.
 
 ## Principles
 

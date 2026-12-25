@@ -7,10 +7,10 @@
 	- Documentation changes should be reviewed in the same way as your code.
 	- Show realistic examples and verify them against the code when possible with type checks, tests, or builds.
 - [Documentation](https://diataxis.fr/) needs to include and be structured around its four different functions: [tutorials, how-to guides, technical reference and explanation](https://documentation.divio.com/introduction/). Each of them requires a distinct mode of [[Writing|writing]].
-	- A tutorial is [[Learning|learning]]-oriented, allows the newcomer to get started, similar to a lesson. E.g: teaching a small child how to cook.
-	- A how-to guide is [[Goals|goal]]-oriented, shows how to solve a specific problem with a series of steps. E.g: a [[Recipes|recipe]] in a cookery book.
-	- An explanation is understanding-oriented, provides background and context. E.g: an article on culinary social history.
-	- A reference guide is information-oriented, describes the machinery and is accurate and complete. E.g: a reference encyclopedia article.
+	- A tutorial is [[Learning|learning]]-oriented, allows the newcomer to get started, similar to a lesson. E.g., teaching a small child how to cook.
+	- A how-to guide is [[Goals|goal]]-oriented, shows how to solve a specific problem with a series of steps. E.g., a [[Recipes|recipe]] in a cookery book.
+	- An explanation is understanding-oriented, provides background and context. E.g., an article on culinary social history.
+	- A reference guide is information-oriented, describes the machinery and is accurate and complete. E.g., a reference encyclopedia article.
 - For reference docs, use a [predictable structure](https://raw.githubusercontent.com/tempoxyz/mpp/refs/heads/main/AGENTS.md): one-line summary, usage, return type or output, parameters or inputs, and clearly marked optional fields.
 - [If someone's having to read your docs, it's not "simple"](https://justsimply.dev/). Remove filler words.
 - [Principles to keep in mind when writing documentation](https://mkaz.blog/misc/notes-on-technical-writing/).

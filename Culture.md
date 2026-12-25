@@ -9,7 +9,7 @@
 - Times change, trends change, cultures change.
 - Culture is in who you hire, who you fire, and who you promote.
 - Foster a culture of [people who care](https://web.archive.org/web/20260426082449/https://grantslatton.com/nobody-cares).
-- Culture conforms to the shape of [[Communication|communication]]. E.g: open, transparent communication fosters more trust and collaboration.
+- Culture conforms to the shape of [[Communication|communication]]. E.g., open, transparent communication fosters more trust and collaboration.
 - You get a good culture when people want to participate in it because it is a good culture.
 - If a culture officially says to do one thing, but actually people do something else, then the latter is more decisive.
 - Culture is shaped by [[Incentives]], but then incentives are themselves implemented by people, who are guided by culture.

@@ -12,7 +12,7 @@ The Open Data landscape has a few problems:
 - **Hard to Use**. Good datasets are hard to use as indexing is difficult and [many standards](https://xkcd.com/927/) compete. However, none of the indexers specify how the data is to be formatted, enforce any standardization, ... Users must still perform traditional forms of data merging, cleaning, and standardization.
 - **No Collaboration**. No [[Incentives|incentives]] exist for people to work on improving or curating datasets.
 - **No Versioning**. Datasets disappear or change without notice. It's hard to know what changed and when. Losing data doesn't just inconvenience a few researchers. It actively hinders scientific progress.
-- **Economic Impact**. The inefficiency in data access and preparation represents a significant economic cost. E.g: thousands of data analysts spending 80% of their [[Time|time]] preparing data for analysis, this represents billions in wasted economic opportunity.
+- **Economic Impact**. The inefficiency in data access and preparation represents a significant economic cost. E.g., thousands of data analysts spending 80% of their [[Time|time]] preparing data for analysis, this represents billions in wasted economic opportunity.
 
 [Open Data can help organizations, scientists, and governments make better decisions](https://twitter.com/patrickc/status/1256987283141492736). It drives innovation and decision-making across virtually every industry and sector. Data is one of the best ways to learn about the world and [[Coordination|coordinate]] people. Imagine if, every time you used a library, you had to find the original developer and hope they had a copy. It would be absurd. Yet that's essentially what we're asking scientists to do. [Science is missing a crucial packaging/publishing/sharing network](https://tom-nicholas.com/blog/2025/science-needs-a-social-network/). [Friction in data sharing hampers collaboration and limits informed decision-making](https://docs.google.com/document/d/1iTl7YWfTAzp8zNXRs01RAIWCP-pRJwQfDg8lsD0TDCM/edit?tab=t.0).
 
@@ -34,7 +34,7 @@ We have better and cheaper infrastructure. That includes things like faster stor
 
 **[The best thing to do with your data will be thought of by someone else](https://youtu.be/_agrBn50kyE?t=925)**.
 
-During the last few years, a large number of new data and open source tools have emerged. There are new query engines (e.g: DuckDB, DataFusion, ...), execution frameworks (WASM), data standards (Arrow, Parquet, ...), and a growing set of open data marketplaces (Datahub, HuggingFace Datasets, Kaggle Datasets). "Small data" deserves more tooling and people working on it. There are many novel technologies too.
+During the last few years, a large number of new data and open source tools have emerged. There are new query engines (e.g., DuckDB, DataFusion, ...), execution frameworks (WASM), data standards (Arrow, Parquet, ...), and a growing set of open data marketplaces (Datahub, HuggingFace Datasets, Kaggle Datasets). "Small data" deserves more tooling and people working on it. There are many novel technologies too.
 
 - [Differential Privacy](https://en.wikipedia.org/wiki/Differential_privacy) that allows releasing statistical information about datasets while protecting the [[Privacy|privacy]] of individual data subjects.
 - Fully Homomorphic Encryption.

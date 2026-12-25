@@ -12,7 +12,7 @@ Communication is the [[Science|science]] of transmitting knowledge to other huma
 	- The [biggest problem with communication is the illusion that it has been accomplished](https://jabian.com/blog/the-illusion-of-communication).
 - Some tips to simplify communications:
 	- Use a few bullet points to put attention on the main points you want to convey.
-	- Without going overboard, use a tasteful amount of graphic design (e.g: bolding one key sentence).
+	- Without going overboard, use a tasteful amount of graphic design (e.g., bolding one key sentence).
 	- Break up a giant nuanced block into sections.
 	- If something is critical, make it visual.
 - **Beware [semantic diffusion](https://martinfowler.com/bliki/SemanticDiffusion.html)**. Popular terms lose their precise meaning as they spread through repeated misinterpretation. Complex ideas get simplified, then distorted, like a game of telephone. The more desirable a term sounds, the more likely it gets misappropriated. Keep pointing back to original definitions rather than abandoning diffused terms.

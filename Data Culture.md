@@ -1,7 +1,7 @@
 # Data Culture
 
 - The data team needs to be focused on delivering insights and supporting decisions. The outcomes of the data team are _decisions_ and a _shared context across the [[Organizations|organization]]_ that makes [[Coordination|coordination]] easier.
-	- Your goal as a data professional is to facilitate [[Making Decisions|decision making]] and [help surface/investigate the performance of a business](https://sqlpatterns.com/p/delivering-value-as-a-data-team) (e.g. [operational](https://twitter.com/ergestx/status/1731324299590479989)).
+	- Your goal as a data professional is to facilitate [[Making Decisions|decision making]] and [help surface/investigate the performance of a business](https://sqlpatterns.com/p/delivering-value-as-a-data-team) (e.g., [operational](https://twitter.com/ergestx/status/1731324299590479989)).
 	- [[Learning]] to drive decisions quickly, a bias to action, is a critical competency for an analyst. Every skill you learn – [[communication]], [[writing]], [[experimentation]], [[Metrics|metric design]] – supports this.
 	- Before starting data work, name the decision owner, the decision, the intervention for a high/low/uncertain result, and the downstream outcome. [A model with no plan to intervene based on its output is not a success](https://ludic.mataroa.blog/blog/most-data-work-seems-fundamentally-worthless/). [Data doesn't make decisions, people do](https://twitter.com/teej_m/status/1765475939084029956).
 - [Data's impact is tough to measure — it doesn't always translate to value](https://dfrieds.com/articles/data-science-reality-vs-expectations.html)
@@ -10,7 +10,7 @@
 - The Data Team should be building and iterating the [Data Product](https://locallyoptimistic.com/post/run-your-data-team-like-a-product-team/).
 	- Notebooks are a workshop. Production systems are the factory. Not everything needs to be put into production. Not everything should be a notebook. You need both. Lean into the strength of each.
 - Data is fundamentally a collaborative design process rather than a tool, an analysis, or even a product. [Data works best when the entire feedback loop from idea to production is an iterative process](https://pedram.substack.com/p/data-can-learn-from-design).
-	- [To get buy-in, explain how the business could benefit from better data](https://youtu.be/Mlz1VwxZuDs) (e.g: more and better insights). Start small and show value.
+	- [To get buy-in, explain how the business could benefit from better data](https://youtu.be/Mlz1VwxZuDs) (e.g., more and better insights). Start small and show value.
 	- Run _[Purpose Meetings](https://www.avo.app/blog/tracking-the-right-product-metrics)_ or [Business Metrics Review](https://youtu.be/nlMn572Dabc).
 		- Purpose Meetings are 30-minute meetings in which stakeholders, engineers and data align on the goal of a release and what is the best way to evaluate the impact and understand its success. Align on the goal, commit on metrics and design the data.
 		- Business Metrics Review is a 30- to 60-minute meeting to chat and explore key metrics and teach how to think with data.
@@ -44,7 +44,7 @@
 	- Executives are expected to be data driven, even if they don't know what it means.
 	- Epistemology of the leadership team really really matters.
 - People problems are orders of magnitude more difficult to solve than data problems.
-- **Integrate data where the decision is made**. E.g: Google showing restaurant scores when you're looking for something for dinner.
+- **Integrate data where the decision is made**. E.g., Google showing restaurant scores when you're looking for something for dinner.
 	- Reduce the time to insights. If the data is already in the tool you're using, then there's zero time to insights. Provide a set of tools with the same data and let people choose depending on the goal.
 	- Data rarely moves fast enough across companies to enable data-informed decisions.
 - [Earning the authority to deny requests is one of the most important factors to running a world-class data team](https://twitter.com/teej_m/status/1420432376270782464)
@@ -59,7 +59,7 @@
 	- [Log assumptions and lessons learned somewhere](https://commoncog.com/no-learning-dont-close-loops/). This information should loop back into the data product.
 - Make the warehouse the source of truth for all the teams.
 	- What data is Finance/HR/Marketing using to set their OKRs? Put that on the warehouse and model it.
-	- [[Metrics]] should be derived from the most realistic data sources. E.g: using internal databases instead of product tracking for "Users Created".
+	- [[Metrics]] should be derived from the most realistic data sources. E.g., using internal databases instead of product tracking for "Users Created".
 - Do you want better data? Hire people interested in data!
 	- Having managers tell the data team to "Find Insights" is a telltale mark of bad data management and organizational structure.
 - The method to improve _anything_ over time:
@@ -105,10 +105,10 @@
 - You can force coordination by making a chart and start the discussion with it. Having a default chart will force people to fight on the definition and also provides a starting point. Discussions are much better when they are based on data and definitions.
 	- Coordination happens when people agree on data, direction, and how to move to the desired place.
 - [Send surveys](https://docs.google.com/forms/d/e/1FAIpQLSfufs_0zOGlFiE6oqrdZU7xCi399CBYbIlZkAMe15GTRRcPZA/viewform) from time to time trying to get pain points and know where issues are.
-	- E.g: Do you have access to the data I need to make decisions in your role?
+	- E.g., Do you have access to the data I need to make decisions in your role?
 - [Bring the collaboration process inline with the assets to allow for better handoffs and feedback](https://pedram.substack.com/p/data-can-learn-from-design).
 - [Culture eats strategy (and tools) for breakfast](https://news.ycombinator.com/item?id=29062266). Until there's a cultural mindset shift towards how companies value data and metadata, nothing will change.
-	- [Tools eat process for breakfast](https://benn.substack.com/p/the-product-is-the-process). No matter how much you blog about best practices, or how many talks you give about better ways to work, people will eventually find their way back into the behavioral grooves cut by the products they use (e.g: dbt, GitHub, ...).
+	- [Tools eat process for breakfast](https://benn.substack.com/p/the-product-is-the-process). No matter how much you blog about best practices, or how many talks you give about better ways to work, people will eventually find their way back into the behavioral grooves cut by the products they use (e.g., dbt, GitHub, ...).
 - Similar to [logical arguments](https://x.com/tayloramurphy/status/1972503102625567172), data alone doesn't always change someone's mind!
 - Most of the work done in data is in an effort to **reduce entropy** — Model data to remove inaccuracies, turn commonly asked questions into self-serve reports, and funnel ad-hoc questions into a formalized request process. This kind of attitude is the nature of data practitioners. In the case of driving decisions with data, **embrace the chaos**.
 	- Data doesn't so much drift towards entropy, **but sprints at it**.

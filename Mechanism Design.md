@@ -10,14 +10,14 @@ A mechanism is a tool that takes in inputs from multiple people, and uses these 
 	- The best engineering designs are those that remove things and make them implicit.
 	- Remember to keep fast [[Feedback Loops]] in mind when designing mechanisms.
 - Mechanism design flips game theory: choose rules (outcomes & payments) so strategic agents reach desired outcomes.
-- An agent's "type" is their private information that determines how much they value each possible outcome (e.g: a bidder's valuation for an item).
+- An agent's "type" is their private information that determines how much they value each possible outcome (e.g., a bidder's valuation for an item).
 - In quasilinear settings (utility = value − payment), mechanisms map reported types to decisions and transfers.
 - The Revelation Principle lets us [[Focus|focus]] on direct, truth-telling mechanisms: DSIC (dominant strategies) or BIC (Bayes-Nash).
 - Gibbard–Satterthwaite impossibility: with three or more options and unrestricted preferences, only dictatorial DSIC choice functions exist.
 - Top Trading Cycles yields Pareto-efficient, individually rational, strategyproof allocations in exchange problems.
 - Most bits of information in the output of a mechanism should come from the participants' inputs, not from hard-coded rules inside of the mechanism itself.
 - A good mechanism is also a mechanism that actually does solve the problems that we care about. If it can't be done completely neutrally, it doesn't mean it should not be done at all.
-- Any mechanism that can help genuinely under-coordinated parties coordinate will, without the right safeguards, also help already-coordinated parties (such as many accounts controlled by the same person) [over-coordinate](https://vitalik.eth.limo/general/2019/04/03/collusion.html) with potential ways to "do wrong" (e.g: extract money from the system).
+- Any mechanism that can help genuinely under-coordinated parties coordinate will, without the right safeguards, also help already-coordinated parties (such as many accounts controlled by the same person) [over-coordinate](https://vitalik.eth.limo/general/2019/04/03/collusion.html) with potential ways to "do wrong" (e.g., extract money from the system).
 - You can increase mechanism complexity if you trade it off for [[Identity|identity]] or collusion resistance. If you figure out a way to make the mechanism identity-resistant, it'll support more complex setups.
 - [Truthtelling games](https://jonathanwarden.com/truthtelling-games/) can incentivize honesty through coordination games where participants win by giving the same answer as others, with truth serving as a powerful Schelling point (truthtelling is the winning strategy only if everybody else tells the truth). Information elicitation mechanisms can get people to reveal private/subjective information truthfully even without verification.
 - Some of the interesting properties of a mechanism are: local/bottom-up decision-making, can be combined in different layers (horizontal / vertical), and [[Modularity|modularity]].

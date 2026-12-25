@@ -22,6 +22,6 @@ Useful when you know what success looks like but cannot currently achieve it.
 
 When you don't know what success looks like
 
-1. Apply the single loop system to the problem of improving your understanding of the problem space (e.g. consume lots of examples and learn to distinguish good from bad) in order to acquire a sense of good taste.
+1. Apply the single loop system to the problem of improving your understanding of the problem space (e.g., consume lots of examples and learn to distinguish good from bad) in order to acquire a sense of good taste.
 2. Apply the single loop system to the problem of doing well according to your own sense of good taste.
 3. Get [[Feedback]] on the result from others. Do they think you did it well? If yes, great! You're good at the thing. If no, either improve your sense of taste or theirs. If you choose yours, go back to step 1 with the new example. If you choose theirs, apply the single loop system to the hard problem of convincing others that your thing is good.

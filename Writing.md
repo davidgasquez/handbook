@@ -28,7 +28,7 @@
 	- Declare and reject the antithesis.
 	- Conclusions.
 - Use positive language rather than negative language.
-- Human beings are wired to respond to storytelling. A story arc is a way to structure ideas to tap into this response, typically by describing a change in the world. This applies to everything, e.g: [[Public Speaking]].
+- Human beings are wired to respond to storytelling. A story arc is a way to structure ideas to tap into this response, typically by describing a change in the world. This applies to everything, e.g., [[Public Speaking]].
 - Find out whether you think mostly on the page or in your head. If you think on the page, don't fully think through your ideas before writing: writing compels your brain to connect the dots. If you think in your head, struggling may mean you need more reading or time for ideas to marinate. [Write whatever helps you think better](https://twitter.com/eugeneyan/status/1256828197410201601).
 - Do enough research for the material to change your initial hypothesis. If an essay emerges in exactly the shape of its outline, the research did not teach you enough. See [[Learning]].
 - [Don't try to _persuade_ people that the idea is true/good. Instead, try to accurately _describe_ where the idea came from, the path which led _you_ to think it's true/plausible/worth a look. In the process, you'll probably convey your own actual level of uncertainty, which is exactly the right thing to do.](https://www.lesswrong.com/posts/Psr9tnQFuEXiuqGcR/how-to-write-quickly-while-maintaining-epistemic-rigor)

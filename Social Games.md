@@ -23,11 +23,11 @@
 - [So Long Sucker](https://boardgamegeek.com/boardgame/8304/so-long-sucker).
 - [Nomic](https://en.wikipedia.org/wiki/Nomic).
 - [Rank Me If You Can](https://app.rankmeifyoucan.com/).
-- Top Ten. One person gets a prompt ("a very hot pan") and the rest has to act in accordance with the numbers they got. The first person has to rank them all.
+- Top Ten. One person gets a prompt ("a very hot pan") and the rest have to act in accordance with the numbers they got. The first person has to rank them all.
 - [Sounds Fishy](https://play.google.com/store/apps/details?id=com.bigpotato.soundsfishy) ([instructions](https://www.scribd.com/document/742741539/Sounds-Fishy-PNP)). One player acts as the question master while another provides the correct answer, with the rest crafting clever bluffs.
-- [Don't Get Got](https://bigpotato.com/products/dont-get-got). Carry-out weird missions without giving yourself away.
+- [Don't Get Got](https://bigpotato.com/products/dont-get-got). Carry out weird missions without giving yourself away.
 - [Phantom Ink](https://resonym.com/game/phantom-ink/). Great word/deduction game in which you are trying to communicate with teammates in a way that does not give information to the other team, even though they hear your communications too.
-- Randomz. Every person gets a random number (e.g from 0 to 100) and they have to say the numbers in order.
+- Randomz. Every person gets a random number (e.g., from 0 to 100) and they have to say the numbers in order.
 - Everyone puts a finger on the same platform. Someone counts to three and says the number of fingers remaining on the platform. If they are correct, they're out.
 - Confidence Interval Game. Select a continuous variable (Iceland Population). Everyone precommits a 95% confidence interval answer. If you're out, you lose 20 points. Among those who are in, the smallest interval on a logarithmic scale earns points equal to the number of players who are in.
 - Grammarly. Make teams. Generate a random word. One person on each team needs to guess it. The rest of the team needs to take turns saying a word that forms a sentence to describe the word.
@@ -36,7 +36,7 @@
 - [Fun Facts](https://cdn.svc.asmodee.net/production-rprod/storage/downloads/games/fun-facts/ff-en01-rules-1661781982d7gR2.pdf)! A cooperative party game that tests how well you know the other players.
 - [Insider](https://oinkgames.com/en/games/analog/insider/). While communicating to others you have to find the right answers to a quiz and also find the "Insider" that is manipulating the discussion.
 - [Poetry for Neanderthals](https://www.explodingkittens.com/products/poetry-for-neanderthals) ([rules](https://cdn.shopify.com/s/files/1/0345/9180/1483/files/PFN-CORE_Instructions_30JAN2024_Web.pdf?v=1706731305)). A competitive word-guessing game where u must speak good or get hit with stick.
-- Cheers to the Governor. As a group, you have to count to 21. The first rule is that 7 and 14 are swapped. Every time you succeed, you say cheers to the governor and add a new rule (e.g: 8 changes direction, 9 is silent, you have to say hello instead of 4, ...).
+- Cheers to the Governor. As a group, you have to count to 21. The first rule is that 7 and 14 are swapped. Every time you succeed, you say cheers to the governor and add a new rule (e.g., 8 changes direction, 9 is silent, you have to say hello instead of 4, ...).
 - Celebrity cup. Add people to a cup and grab 2. You need to defend why that couple will work.
 - [[Thinking|Deduction]] Games like "Who Has the Hat".
 - Handmade [Chronology](https://boardgamegeek.com/boardgame/834/chronology). Write up events as a group, [then sort them out](https://boardgamegeek.com/video/47758/chronology/chronology-overview).
@@ -74,15 +74,15 @@
 	- Team skill games
 		- Synchronized stopwatch. Everyone starts their timer at the same time and tries to stop at 15 seconds without looking.
 		- Mind meld. Two teammates each say a random word at the same time. On each round, both say a word that connects the previous two. Fewest rounds to say the same word wins.
-		- Hive mind. Give everyone the same 10 prompts (e.g. "a yellow thing", "a country in Africa"). Teammates write answers independently. The team with the most matches wins.
+		- Hive mind. Give everyone the same 10 prompts (e.g., "a yellow thing", "a country in Africa"). Teammates write answers independently. The team with the most matches wins.
 		- Silent sorting. Line up by birthday, shoe size or distance from your birthplace without speaking or writing.
 		- Human photocopier. Show the first player on each team the same drawing. Each player redraws it from memory and passes only their copy to the next teammate. Compare both teams' final drawings to the original.
 		- Card sorting. Each team splits a shuffled deck into red and black piles. The fastest team with no mistakes wins.
-- DIY Fibbage. Take turns making up trivia questions about yourselves or the group (e.g. "Why did we leave the party early?").
+- DIY Fibbage. Take turns making up trivia questions about yourselves or the group (e.g., "Why did we leave the party early?").
 	- The host writes down the truth. Everyone else secretly submits a plausible lie.
 	- The host shuffles the answers and reads them aloud. Everyone else votes for the truth.
 	- Score 2 points for guessing the truth and 1 point for each person who picks your lie.
-- DIY The Poll Mine. Everyone secretly ranks their top three picks (e.g. "Who would survive longest on a desert island?"). The host tallies 3, 2, and 1 points. Teams take turns guessing the group’s top three, scoring 1 point per hit.
+- DIY The Poll Mine. Everyone secretly ranks their top three picks (e.g., "Who would survive longest on a desert island?"). The host tallies 3, 2, and 1 points. Teams take turns guessing the group’s top three, scoring 1 point per hit.
 - DIY Drawful. Draw a secret prompt. Everyone else submits a fake title, then votes for the real one. Score 2 points for guessing right and 1 per vote for your title.
 - [Jackbox Party Games](https://jackbox.tv/)
 - [Sloppy Forgeries](https://playfulsystems.com/sloppy-forgeries/)
@@ -115,7 +115,7 @@
 
 ## [[Dungeons and Dragons|RPGs]]
 
-- [Laser and Feelings](http://onesevendesign.com/lasers_and_feelings_rpg.pdf). Also [with hacks](https://writingalchemy.net/resources/lasers-and-feelings-hacks/)!
+- [Lasers & Feelings](http://onesevendesign.com/lasers_and_feelings_rpg.pdf). Also [with hacks](https://writingalchemy.net/resources/lasers-and-feelings-hacks/)!
 - [Honey Heist](https://gshowitt.itch.io/honey-heist).
 - [Lady Blackbird](http://www.onesevendesign.com/ladyblackbird/) ([PDF](https://web.archive.org/web/20250119094501/https://ladyblackbird.org/downloads/lady_blackbird.pdf)).
 - [Everyone is John](https://img.4plebs.org/boards/tg/image/1377/34/1377343288798.pdf).
@@ -125,7 +125,7 @@
 ## [[Web Based Tools|Online Platforms]]
 
 - [Netgames](https://netgames.io/). Social games for your phone.
-- [Skribble.io](https://skribbl.io). Drawing game.
+- [Skribbl.io](https://skribbl.io). Drawing game.
 - [Rocket Crab](https://rocketcrab.com/). Party games for phones.
 - [Gartic Phone](https://garticphone.com/). The drawing telephone game.
 - [Quicksplain](https://quicksplain.com/). Party trivia game for groups of 2 to 8 people that tests your knowledge on a variety of topics.

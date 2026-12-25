@@ -8,7 +8,7 @@
 	- Each tool can use and share the same definitions, events, and properties.
 	- Tracking is less dependent on business rules.
 	- Centralized tests can be added to validate assumptions.
-	- It removes some tools' limitations (e.g. Customer.io's ways of doing segmentation, Pendo's limitation on events cohort).
+	- It removes some tools' limitations (e.g., Customer.io's ways of doing segmentation, Pendo's limitation on events cohort).
 	- SQL Queries will return the same numbers as other BI tools like Mixpanel.
 - You get to use all the data you have, improving your [[Data Culture]].
 	- You can use the real source of truth for all the events and not rely on tracking only.

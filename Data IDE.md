@@ -16,7 +16,7 @@ After playing with [Rill Developer](https://github.com/rilldata/rill-developer),
 	- Similar to [evidence.dev](https://evidence.dev/) or [portal.js](https://portaljs.org/).
 - It could also have "smart" data checks. Similar to [deepchecks](https://github.com/deepchecks/deepchecks) alerting about anomalies, outliers, noisy variables, ...
 - Given a large amount of [[Open Data]]. It could offer a way for people to upload their datasets [and get them augmented](https://web.archive.org/web/20251212035733/https://subsets.io/).
-	- E.g: Upload a CSV with year and country and the tool could suggest GDP per capita or population.
+	- E.g., Upload a CSV with year and country and the tool could suggest GDP per capita or population.
 
 Could be an awesome front end to explore Open Data.
 

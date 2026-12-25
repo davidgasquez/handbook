@@ -10,7 +10,7 @@ A programmer should know [lots](http://programmer.97things.oreilly.com/wiki/inde
 	- Add complexity only where you must.
 	- Clarity is better than cleverness.
 	- Design for visibility to make inspection and debugging easier.
-	- Do the [simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/). Start with the absolute minimum viable implementation and only add complexity when new requirements absolutely demand it (e.g: Unix tools remain incredibly powerful and efficient for "Big Data").
+	- Do the [simplest thing that could possibly work](https://www.seangoedecke.com/the-simplest-thing-that-could-possibly-work/). Start with the absolute minimum viable implementation and only add complexity when new requirements absolutely demand it (e.g., Unix tools remain incredibly powerful and efficient for "Big Data").
 	- Good system design looks "boring". Impressive complexity often signals over-design. Start simple and evolve.
 	- Benefits of simplicity: ease of understanding, ease of change (improvement), ease of debugging, flexibility. [The goal of software design is to create chunks or slices that fit into a human mind](https://mobile.twitter.com/KentBeck/status/1354418068869398538). The software keeps growing but the human mind maxes out, so we have to keep chunking and slicing differently if we want to keep making changes.
 	- We are simple apes and we like simple stone tools.
@@ -127,7 +127,7 @@ A programmer should know [lots](http://programmer.97things.oreilly.com/wiki/inde
 	- Requests that take action (particularly high-stakes action like payments) should include some kind of idempotency key to make retries safe.
 	- Your API will always be a source of incidents. Make sure you have rate limits and kill switches in place.
 	- Before proposing any solution, describe the input and output concretely.
-	- Think hard about data access patterns and reduce the work for them at every step (e.g. mechanical sympathy).
+	- Think hard about data access patterns and reduce the work for them at every step (e.g., mechanical sympathy).
 
 ## Software Taste
 

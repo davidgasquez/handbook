@@ -10,7 +10,7 @@ Write down processes, take measurements and then iterate. **Speed of iteration b
 
 1. There's a kind of process that makes things that were previously impossible to do, possible.
 2. Then there's a kind of process that makes something that was previously possible significantly simpler.
-3. And then there's everything else. E.g: telling people to behave slightly differently from what common sense tells them to do without making any impact.
+3. And then there's everything else. E.g., telling people to behave slightly differently from what common sense tells them to do without making any impact.
 
 ## Process Optimization
 

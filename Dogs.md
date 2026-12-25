@@ -51,7 +51,7 @@
 - Make what they want contingent on what you want them to do first. For example, checking out another dog after looking at you.
 - When playing with your pup, have him settle down for frequent short interludes every one or two minutes. Initially have the pup lie still for a few seconds before letting him play again. After a minute, interrupt the play session once more with a three-second settle-down. Then try for four seconds, then five, eight, ten, and so on. Although being yo-yoed between the commands "Settle down" and "Let's play" is difficult at first, the puppy soon learns to settle down quickly and happily.
 - End the training sessions before they get unhappy so they continue coming back for more and thinking it's fun.
-- Don't allow two failures in a row. E.g: If your puppy breaks the stay, make it easier next time.
+- Don't allow two failures in a row. E.g., If your puppy breaks the stay, make it easier next time.
 - Add music to your training sessions to get it associated with positive rewards.
 - Train before eating so the rewards have more value and they are [more interested in the tricks](https://youtu.be/knYNa0U5QZU).
 - Movement builds drive. Be energetic in the training session.
@@ -61,7 +61,7 @@
 - You can speed up a trick by training it with toys. Also, you can add tricks in between "drop it" and "get it" to reinforce them.
 - Once the behavior is established, start to reinforce intermittently.
 - For clicker training the main loop is: click, pause, feed. Always feed after clicking! You can charge the clicker while playing [[Dogs#Training Games|training games]].
-- Develop gradual exposures to new things. Break the challenge into small steps and reward for each step to build confidence. E.g: [reactivity](https://youtu.be/QQ3i6FRyoFs).
+- Develop gradual exposures to new things. Break the challenge into small steps and reward for each step to build confidence. E.g., [reactivity](https://youtu.be/QQ3i6FRyoFs).
 
 ### Training Games
 
@@ -91,7 +91,7 @@
 
 ### Improving Recall
 
-- Work on basic exercises (e.g: [calling your dog when you know it's going to come](https://www.youtube.com/watch?v=SVJe2VgoYV4), [making them go through your legs](https://youtu.be/jdbZErtB9Ok), ...).
+- Work on basic exercises (e.g., [calling your dog when you know it's going to come](https://www.youtube.com/watch?v=SVJe2VgoYV4), [making them go through your legs](https://youtu.be/jdbZErtB9Ok), ...).
 - The key to a great recall is to [counter-condition the dog so it remains calm under all conditions](https://youtu.be/6uTgSr0acBo). Condition the dog to be relaxed around wildlife and pay attention to you.
 - Give your dog access to what they want when they come back to you ([Premack Principle](https://www.akc.org/expert-advice/training/what-is-the-premack-principle-in-dog-training/)). If that's not an option, try to give them a great reward (or a combination like praise, food, petting and vocal inflection).
 	- Don't call your dog just to end his fun. If you do this it decreases the chance he/she will want to come back to you when called. Instead, recall often and treat without putting on the lead or ending the fun.

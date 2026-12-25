@@ -26,7 +26,7 @@ Data Pipelines are a set of actions that extract data, transform it, and then lo
 - **Reliability**: Errors in the pipelines can be recovered. Pipelines are monitored and tested. Data is saved in each step (storage is cheap) so it can be used later if needed. For example, adding a new column to a table can be done by extracting the column from the intermediary data without having to query the data source. It is better to support 1 feature that works reliably and has a great UX than 2 that are unreliable or hard to use. One solid step is better than 2 finicky ones.
 - **[[Modularity]]**: Steps are independent, declarative, and [[Idempotence|idempotent]]. This makes pipelines composable.
 - **Consistency**: Same conventions and design patterns across pipelines. If a failure is actionable for the user, clearly let them know what they can do. Schema on write as there is always a schema.
-- **Efficiency**: Low event latency when needed. Easy to scale up and down. A user should not be able to configure something that will not work. Don't mix heterogeneous workloads under the same tooling (e.g: big data warehouses doing simple queries 95% of their [[Time|time]] and 1 big batch once a day).
+- **Efficiency**: Low event latency when needed. Easy to scale up and down. A user should not be able to configure something that will not work. Don't mix heterogeneous workloads under the same tooling (e.g., big data warehouses doing simple queries 95% of their [[Time|time]] and 1 big batch once a day).
 - **Flexibility**: Steps change to conform to data points. Changes don't stop the pipeline or lose data. Fail fast and upstream.
 
 ### Data Flow
@@ -38,7 +38,7 @@ graph LR;
  C-->D;
 ```
 
-- In each step of the pipeline there are producers of data and consumers. Consumers can also be producers, e.g `B` is both consumer of `A`'s data and producer of `D`'s data.
+- In each step of the pipeline there are producers of data and consumers. Consumers can also be producers, e.g., `B` is both consumer of `A`'s data and producer of `D`'s data.
 	- Decouple producers and consumers adding a layer in between. That can be something as simple as a text file or as complex as a [[Databases|database]].
 - **Schemas change**. Most of the time you won't be there at the exact time of the change so aim to save everything.
 	- Ideally, the schema will evolve in a backward-compatible way:

@@ -11,7 +11,7 @@ Best practices to follow when building and managing a roadmap:
 - Review regularly
 - Stay flexible
 
-A roadmap needs to have different resolutions (zoom) tuned for different use cases. E.g: user-oriented roadmap with linear milestones and monthly or quarterly milestones.
+A roadmap needs to have different resolutions (zoom) tuned for different use cases. E.g., user-oriented roadmap with linear milestones and monthly or quarterly milestones.
 
 ## Process
 

@@ -45,10 +45,10 @@
 - Ignore the irrational and [unproductive obsession](https://waitbutwhy.com/2014/06/taming-mammoth-let-peoples-opinions-run-life.html) with what other people think of you. Figure out what actually matters to you and live according to it.
 - [What gives you energy and what sucks your energy?](https://twitter.com/rrhoover/status/1346268904239161344) Figure it out and act accordingly.
 - Avoid conspicuous consumption.
-- Overcome the bystander effect: there is something that everyone wants to *happen* but nobody wants to be the one to *do* it. Develop the reflex of noticing bystander apathy in your environment, and actively do the thing. E.g. ask a question when there's a confusing point in a talk, notice tiny tragedies of the commons (an empty jug of water that nobody wants to refill), notice when everyone feels uncomfortable being the first to, say, dance at a party, and just do it.
+- Overcome the bystander effect: there is something that everyone wants to *happen* but nobody wants to be the one to *do* it. Develop the reflex of noticing bystander apathy in your environment, and actively do the thing. E.g., ask a question when there's a confusing point in a talk, notice tiny tragedies of the commons (an empty jug of water that nobody wants to refill), notice when everyone feels uncomfortable being the first to, say, dance at a party, and just do it.
 - [Our behavior is made up of a complex and chaotic soup of so many factors that it's downright silly to think there's a singular, autonomous "you" calling the shots](https://youtu.be/GRYcSuyLiJk).
 - Tools and [[Ideas|ideas]] are not neutral. They bake in principles and [[Values|values]].
-	- E.g: [[Social Media Issues|social media]] encourages rage, [[Blockchain]] protocols "waste" energy using Proof of Work.
+	- E.g., [[Social Media Issues|social media]] encourages rage, [[Blockchain]] protocols "waste" energy using Proof of Work.
 	- A person holding a hammer interacts with the world in a different way. It is a different entity. Same with ideas.
 - Most of the world is held together with duct tape, so don't be surprised when it breaks.
 - Cultivate your information diet.
@@ -56,7 +56,7 @@
 	- Agency is a learnable skill, not an inherent trait.
 	- High agency combines [clear thinking, bias to action, and disagreeability](https://www.highagency.com/). Use all three in [[Problem Solving]].
 	- Ask for things, even if they seem unreasonable, to test boundaries and learn to absorb "no."
-	- Seek real [[Feedback]] (e.g. anonymous).
+	- Seek real [[Feedback]] (e.g., anonymous).
 	- Meet a wide range of people, as valuable opportunities often come from unexpected connections.
 	- Burnout is a major killer of agency and creativity. Prioritize rest and sustainable effort.
 - [Slowing down, and offering more time to the act of consumption, immediately increases comprehension and enjoyment](https://www.raptitude.com/2025/12/maybe-the-default-settings-are-too-high/). Slowing down your rate of consumption will inevitably change what you want to consume.

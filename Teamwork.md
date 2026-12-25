@@ -7,7 +7,7 @@
 	- Define boundaries and limitations of each component.
 - Work in the open and [[Documentation|document]] everything. Transparency increases understanding and reduces synchronization challenges. **[Emulate Open Source projects](https://tomayko.com/blog/2012/adopt-an-open-source-process-constraints) and [[Remote Jobs|remote companies]]**.
 	- [Write weekly updates](https://web.archive.org/web/20250301174513/https://doingweeknotes.com/) and share them in a common place.
-		- What is shipping (e.g. what is on the near horizon).
+		- What is shipping (e.g., what is on the near horizon).
 		- Why is it important / what is now possible as a result / why should people care?
 		- How are things progressing. Any blockers?
 	- Transparency allows a team to hold itself accountable. This is achieved through practices like recording all decisions and maintaining uniform, transparent compensation.
@@ -71,7 +71,7 @@
 - [Mutual trust allows for greatest collaborations and innovations](https://youtu.be/WF7J7qtZ8TA). Conversely, the absence of mutual trust creates a culture of fear, which is anathema to knowledge work.
 - Times change, trends change, cultures change. Make it explicit.
 - Organizations have "load-bearing illegible components" beyond formal rules. Understanding these unwritten dynamics is crucial for effective work.
-- Spend time at work thinking strategically. E.g: Think about the approach you will take to address the company's needs over the medium to long term.
+- Spend time at work thinking strategically. E.g., Think about the approach you will take to address the company's needs over the medium to long term.
 - **How to drive change in a team**: find people who agree on the problem, start small, experiment, scale, repeat. Making big change is hard. Keeping things simple is hard.
 	- On the other hand, beware of changing too many things. You don't feel the pain of things you're not doing!
 - Scale organizational efforts across a portfolio of synergistic products.
@@ -121,7 +121,7 @@
 - [Learned helplessness](https://en.wikipedia.org/wiki/Learned_helplessness) can happen in a team. Two of the main reasons of this [normalization of deviance](https://danluu.com/wat/):
 	- The team needs to follow processes that have either been externally imposed, or internally imposed but no one remembers exactly why.
 	- The sheer scale and/or complexity of how things work. There is truly no one who understands the emergent behavior of the [[Systems|system]].
-		- E.g: Slow _boiling frog_ situations where existing tools have become ineffective but no one noticed.
+		- E.g., Slow _boiling frog_ situations where existing tools have become ineffective but no one noticed.
 - [Act as if you might leave on short notice](https://jmmv.dev/2021/04/always-be-quitting.html). Document your knowledge, long-term plans, meetings, train people around you, empower other people, delegate and keep learning!
 	- Write everything in plain text and in a shared place so it is not lost.
 - Don't delegate thinking, delegate work.
@@ -210,7 +210,7 @@
 	- [Kubernetes Governance](https://github.com/kubernetes/community/blob/master/governance.md).
 	- [Linear Method](https://linear.app/method/introduction).
 - Guides to Communications:
-	- [Gitlab Communications](https://about.gitlab.com/handbook/communication/).
+	- [GitLab Communications](https://about.gitlab.com/handbook/communication/).
 	- [Basecamp Communications](https://basecamp.com/guides/how-we-communicate).
 - [Engineering Fundamentals Checklist](https://web.archive.org/web/20240725011118/https://microsoft.github.io/code-with-engineering-playbook/ENG-FUNDAMENTALS-CHECKLIST/).
 - [Know Your Team](https://knowyourteam.com/blog/). Thoughts on how to become a better leader, and avoid being a bad boss.

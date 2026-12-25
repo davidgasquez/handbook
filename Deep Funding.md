@@ -36,8 +36,8 @@ Deep Funding can be viewed as a [Software-2.0](https://karpathy.medium.com/softw
 
 So far, Deep Funding has been implemented like this:
 
-1. A list of projects is chosen. This is usually provided by an external entity or process (e.g: the [best model from the ML competition](https://cryptopond.xyz/modelfactory/detail/2564617) chooses the next 100 projects). So far a DAG/graph structure has not been needed since all projects have been compared for their impact on the "Ethereum Ecosystem".
-	- In its current shape, the graph's vertices are projects and the edges are the relative impact of each project in its parent. The same approach could be used for [anything that matches the graph](https://x.com/VitalikButerin/status/1981946493780345303) shape (e.g: science research).
+1. A list of projects is chosen. This is usually provided by an external entity or process (e.g., the [best model from the ML competition](https://cryptopond.xyz/modelfactory/detail/2564617) chooses the next 100 projects). So far a DAG/graph structure has not been needed since all projects have been compared for their impact on the "Ethereum Ecosystem".
+	- In its current shape, the graph's vertices are projects and the edges are the relative impact of each project in its parent. The same approach could be used for [anything that matches the graph](https://x.com/VitalikButerin/status/1981946493780345303) shape (e.g., science research).
 2. Jurors do pairwise comparisons between projects. An aggregation method is chosen (Huber loss, L2 norm in log space, ...) to derive the "ground truth" relative project weights.
 3. An ML competition and [a Prediction Market](https://ethresear.ch/t/deep-funding-a-prediction-market-for-open-source-dependencies/23101) are kicked off. Modelers and traders are evaluated against a holdout set of pairwise comparisons.
 4. Participants are rewarded based on how close they get to the "jurors' ground truth".
@@ -54,23 +54,23 @@ After participating in the ML competition and Prediction Market, and doing a few
 	- Messy jurors have [disproportionate impact on the weights](https://davidgasquez.github.io/deepfunding-trial-data-analysis/#-robustness-checks)
 	- Weights are not consistent due to the limited amount of data collected and the variance in it
 	- Large graphs (hundreds of projects) make getting accurate weights from the pairwise evaluation infeasible
-		- E.g. GG24 round has ~100 projects and [would need more than 3000 "actively sampled" comparisons to get to a relative error of 10%](https://arxiv.org/pdf/1505.01462)
+		- E.g., GG24 round has ~100 projects and [would need more than 3000 "actively sampled" comparisons to get to a relative error of 10%](https://arxiv.org/pdf/1505.01462)
 		- This approach/paradigm requires more training examples than jurors can produce in a reasonable span of time
 - **Mechanism Settings**
 	- Some parameters have a large effect and haven't been adjusted
 	- The aggregation formula (Huber loss, log loss, Bradley-Terry, ...) has a very large impact on both modelers/traders and project rewards
 	- Need more process around who chooses the aggregation formula and why it is chosen
-	- In the pilot (huber loss), some projects got weights on a scale jurors didn't feel reasonable (e.g: EIPs repo got 30%)
+	- In the pilot (huber loss), some projects got weights on a scale jurors didn't feel reasonable (e.g., EIPs repo got 30%)
 	- The prediction market might cause good modelers to not participate as entry time is more important than having a good model
 	- There might be an incentive to game the market at the last minute
 		- Might be worth it to increase your project share given the money distribution
 - **Weights Evaluation**
 	- [How do we measure success?](https://davidgasquez.com/weight-allocation-mechanism-evals/) If the goal of pattern recognition was to classify objects in a scene, it made sense to score an algorithm by how often it succeeded in doing so. What is the equivalent for Deep Funding? What is the [metric we are optimizing](https://mlhp.stanford.edu/src/chap4.html#sec-metric-elicitation)?
 	- Once the weights are set, there isn't [a process to evaluate how "fit" they are](https://davidgasquez.com/weight-allocation-mechanism-evals/)
-		- E.g: the current idea is to gather a connected graph of pairwise comparisons, why not use that to reward projects directly and skip the Prediction Market?
+		- E.g., the current idea is to gather a connected graph of pairwise comparisons, why not use that to reward projects directly and skip the Prediction Market?
 	- We need falsifiable hypotheses to validate Deep Funding is "better"
 - **Graph Maintenance**
-	- If the process takes a few weeks, the weights might change significantly (e.g: a project releases a major version)
+	- If the process takes a few weeks, the weights might change significantly (e.g., a project releases a major version)
 	- Jurors are also affected by temporal drift and their preferences evolve over time
 
 ## Ideas
@@ -82,11 +82,11 @@ After participating in the ML competition and Prediction Market, and doing a few
 - Instead of one canonical graph, allow different stakeholder groups (developers, funders, users) to maintain their own weight overlays on the same edge structure. Aggregate these views using quadratic or other mechanisms
 	- If there is a plurality of these "dependency graphs" (or just different sets of weights), the funding organization can choose which one to use! The curators gain a % of the money for their service. This creates a market-like mechanism that incentivizes useful curation.
 - Let the dependent set their weight percentage if they're around.
-- Let the applicants apply with whatever "abstraction level" they want (e.g: a whole framework, one repository, an entire organization). Rely on pairwise comparisons to resolve conflicts.
+- Let the applicants apply with whatever "abstraction level" they want (e.g., a whole framework, one repository, an entire organization). Rely on pairwise comparisons to resolve conflicts.
 - Have hypercerts or similar. The price of these (total value) sets the weights across dependencies (`numpy`'s certificates trade at 3x the price of a utility library, the edge weight reflects this)
 - If there are reviewers/validators/jurors, they need to be public so they have some sort of reputation
 	- Reputation system for Jurors
-		- E.g: whose score is closer to the final one. This biases towards averages
+		- E.g., whose score is closer to the final one. This biases towards averages
 		- Use graph algorithms ([MaxFlow](https://web.archive.org/web/20260208111748/https://maxflow.one/how-it-works)) to weight jurors. This trust layer makes all human inputs (juror ratings, edge proposals, curation) Sybil-resistant and accountable. People don't get "one vote per account": they get influence proportional to how much the network trusts them, based on who publicly vouches for whom. Vouches are binary and simple, but they're recursively weighted by the voucher's own trust and penalized if someone vouches for too many others, which makes spam and fake networks costly.
 	- Account for jurors' biases with Hierarchical Bradley Terry or similar
 	- Allow anyone to be a juror, select jurors based on their skills

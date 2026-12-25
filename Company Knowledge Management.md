@@ -39,16 +39,16 @@ There are some basic principles and [[values]] that will make maintaining and ev
 - [[Documentation]] should have a common entry point to increase discovery. Each team can have its own [[processes]] on top.
 - At a company level, each team documents differently. To make the most of that, grow the knowledge organically and locally, not top down. Each team should have its own permissionless and open way of working and should be made public to the rest of the company. That way they can evolve the system to fit their needs. Then, there is a standard protocol to share information between teams.
 	- The protocol serves as the team communications API. An abstraction over the inner workings of the team that is common to all the other teams.
-	- E.g: Each team having a homepage [README](https://tom.preston-werner.com/2010/08/23/readme-driven-development) with links to their [[Slack]], ticket system, and processes.
+	- E.g., Each team having a homepage [README](https://tom.preston-werner.com/2010/08/23/readme-driven-development) with links to their [[Slack]], ticket system, and processes.
 	- Since the protocol is shared between apps, you can build different views on top of the knowledge and tasks via APIs.
 - Add as much information to your tickets/issues as possible. If the tickets/issues are any good, you'll find relevant tickets with links and extra information. That makes it easy to tell what is current vs. what is 3 years old. The approach is something like Kafka (a log of everything that happened) versus a database with the current state of the world.
 - [Every document you write can fall into one of two categories](https://web.archive.org/web/20250519021618/https://clrcrl.com/2021/11/30/fighting-the-entropy-of-knowledge.html):
-	- Type 1: A point-in-[[Time|time]] document, that should lose relevance at some point. e.g. meeting notes, feature specs that get completed, [[feedback]] that gets addressed
-	- Type 2: A source of truth document, that should be maintained over time, e.g. "How work gets done at". May also be referred to as "evergreen" content.
+	- Type 1: A point-in-[[Time|time]] document, that should lose relevance at some point. e.g., meeting notes, feature specs that get completed, [[feedback]] that gets addressed
+	- Type 2: A source of truth document, that should be maintained over time, e.g., "How work gets done at". May also be referred to as "evergreen" content.
 - Keep some basic structure, but provide a good search.
 - You can connect everything to Slack (search engine powered by humans).
 	- Keeping information across N tools causes scattered information.
-	- E.g. Integrate Notion with Slack so search is done from there.
+	- E.g., Integrate Notion with Slack so search is done from there.
 	- [If Slack had access to your entire knowledge base, it could answer at least the most commonly asked questions automatically.](https://julian.digital/2020/11/20/chief-notion-officer/)
 	- Ask questions in public channels! If someone sends you a handbook link, that means you have the answer documented - they don't mean that you should have found that yourself or that this is the complete answer. If the answer to a question isn't documented, make a pull request to add it to the handbook in a place you have looked for it.
 
@@ -61,7 +61,7 @@ There are some basic principles and [[values]] that will make maintaining and ev
 - You can't simply index data from different sources and expose it all raw.
 	- Copying every table into a lake never solved analytics. Indexing every document will not solve context.
 - A company-owned layer should encode metric definitions, grain, exceptions, historical changes, and trusted evidence paths.
-- Human effort alone wont scale a company anymore. The company processes need to be rethough from scratch to make everything legible to agents and easy to review by humans.
+- Human effort alone won't scale a company anymore. The company processes need to be rethought from scratch to make everything legible to agents and easy to review by humans.
 
 ### Context Systems
 

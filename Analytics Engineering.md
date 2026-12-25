@@ -16,7 +16,7 @@
 - Analytics work can be roughly split in two buckets:
 	1. Building automated [[Systems]], from [[Metrics|metrics]] to [[Dashboards]], to enable self-service use cases for business users. This is what we now typically call analytics engineering.
 	2. Doing ad-hoc analyses, to answer some questions directly.
-- Make your modeling approach explicit (e.g. [Dimensional Modeling](https://youtu.be/lWPiSZf7-uQ)).
+- Make your modeling approach explicit (e.g., [Dimensional Modeling](https://youtu.be/lWPiSZf7-uQ)).
 - Modeling reality gets complex quickly. There are small nuances, special conditions, things that changed, edge cases and, of course, errors.
 - Imagine your company today as a human society where only half the population can read (understand the data), one tenth can write (SQL queries), where half a dozen languages are spoken, and where most of the books ([[Dashboards]]/insight reports) in the library contain things that once were true but have since been outdated (but you don't know which ones). Not a highly productive information ecosystem.
 - Domain knowledge is more important than your coding skills.

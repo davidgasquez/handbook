@@ -12,4 +12,4 @@
 - [Don't fight the weights](https://www.dbreunig.com/2025/11/11/don-t-fight-the-weights.html). Models are tuned to the tools in their training harness. Prefer tool shapes they already expect.
 	- Repetition and ALL CAPS in a prompt usually mean you're fighting the weights. Change the setup instead of shouting.
 - Understand [benchmarking](https://mlbenchmarks.org/) and what it really represents.
-- [[Prompt Engineering]] (how to ask), and [[Context Engineering]] (what goes into the context window) are the levels you have to elicis useful responses.
+- [[Prompt Engineering]] (how to ask) and [[Context Engineering]] (what goes into the context window) are the levers you can use to elicit useful responses.

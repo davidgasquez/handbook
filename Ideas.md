@@ -87,7 +87,7 @@ A few personal random ideas. A multitude of bad ideas is necessary for one good 
 - Distillation. Deeply digesting ideas, and putting them together into a framework of thinking.
 	- Made by a small number of people with a strong vision and a deep investment in the article.
 - Publication.
-	- Should have different resolutions. E.g: [[Blogging|Blog post]] for the general public, article for the scientific community, paper for the raw idea.
+	- Should have different resolutions. E.g., [[Blogging|Blog post]] for the general public, article for the scientific community, paper for the raw idea.
 
 ### City Discovery
 
@@ -103,7 +103,7 @@ Would love to work on [a company/cooperative focused on improving things with da
 - Small core team ([5-15 people](https://x.com/kepano/status/1706690014657274201))
 - Remote-first, asynchronous communications first
 - No managers or PMs
-- Bootstraped
+- Bootstrapped
 - Transparent decision-making
 - Profit-sharing among the team
 - Purpose-driven
@@ -120,13 +120,13 @@ Would love to work on [a company/cooperative focused on improving things with da
 
 ### Evolutionary Algorithms with LLMs
 
-- If there is a task that you can measure (e.g: Kaggle competition), you can use evolutionary algorithms to find the best solution by providing a population of LLMs producing code / features.
+- If there is a task that you can measure (e.g., Kaggle competition), you can use evolutionary algorithms to find the best solution by providing a population of LLMs producing code / features.
 - Each individual genome is a [prompt](https://github.com/shobrook/promptimal/blob/master/promptimal/optimizer/prompts.py) and a goal. Run and mix them to produce a new generation!
 - The fitness is the evaluation of the model against the evaluation metric.
 
 ### Decentralized Kaggle
 
-There are many datasets that, while being public goods, are either hard to get or directly not available to the public. The work needed to curate, distribute, and publish them is not well supported in almost all ecosystems. E.g: Dune (closed and very expensive) is the main data layer for blockchains (open and permissionless). Teams spend lots of time and engineering on delivering high-quality datasets. **Is there a way we can incentivize this kind of work**?
+There are many datasets that, while being public goods, are either hard to get or directly not available to the public. The work needed to curate, distribute, and publish them is not well supported in almost all ecosystems. E.g., Dune (closed and very expensive) is the main data layer for blockchains (open and permissionless). Teams spend lots of time and engineering on delivering high-quality datasets. **Is there a way we can incentivize this kind of work**?
 
 In the blockchain data example, everyone is forced to run `cryo` because there isn't a matchmaking market for data. Everyone has to repeat the same work as sharing the data is not rewarded.
 
@@ -135,8 +135,8 @@ The idea would be to have a Kaggle-style competition that can incentivize the cr
 - The host of the competition gathers samples from multiple sources and creates a small "test dataset".
 - Participants don't know which rows are being evaluated on and are incentivized to submit accurate values for all the rows.
 - A distance metric is used to measure accuracy and value of the submitted datasets.
-- With enough participants, the final dataset could be a function of the best submissions (e.g: a vote where each row is decided as the most common submitted row from top participants or the average of them)
-- Could also be another twist on Kaggle, mixing the ML competition aspects with prediction markets (e.g: Polymarket).
+- With enough participants, the final dataset could be a function of the best submissions (e.g., a vote where each row is decided as the most common submitted row from top participants or the average of them)
+- Could also be another twist on Kaggle, mixing the ML competition aspects with prediction markets (e.g., Polymarket).
 - [Fix the ML model, encourage participants to gather the data and measure based on the impact on the final metric](https://www.dataperf.org/training-set-acquisition).
 - Similar to Numerai, participants send submissions and stake some amount of money.
 - The best submissions are selected and the money is distributed among the participants depending on their stake.

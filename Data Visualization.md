@@ -4,7 +4,7 @@ Charts can be more memorable, shareable, and quickly understood than written exp
 
 ## Why Visualize Data
 
-- Visualizing data helps spot patterns, trends, and unusual data points that are hard to see in averages or summaries alone. A chart can reveal what an aggregate hides (e.g: [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)).
+- Visualizing data helps spot patterns, trends, and unusual data points that are hard to see in averages or summaries alone. A chart can reveal what an aggregate hides (e.g., [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet)).
 - Diagrams can explain concepts faster than text. A few-second visual can replace a long, confused explanation.
 - A good chart communicates faster than 1,000 words, but that power comes with responsibility. Misleading charts spread just as easily as accurate ones.
 - Plotting data helps spot potential errors and artefacts before publishing.

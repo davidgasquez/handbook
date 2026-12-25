@@ -4,7 +4,7 @@
 - It's all about [[Coordination]]. [Coordination _adds complexity_ to your systems which makes them harder to change and work with](https://itnext.io/the-origin-of-complexity-8ecb39130fc). We need more coordination when things get bigger, order matters and consistency is important.
 	- Split things up (teams, code, data) into smaller sets.
 	- Make sure no one gets blocked.
-	- Make things composable (e.g: Unix).
+	- Make things composable (e.g., Unix).
 	- Make processes [[Idempotence|idempotent]] and [[Automation|automated]].
 	- [Put mechanisms in place that enable the organization to learn and adapt](https://www.remyevard.com/posts/2021/11/30/healthy-organizations.html).
 	- [The limiting factor of software engineering has never been code production. It is complexity management](https://x.com/__tinygrad__/status/2082122330051129766).
@@ -59,7 +59,7 @@
 	- [The causal structure of your business does not care about departments](https://commoncog.com/becoming-data-driven-first-principles/).
 	- [As organizations become less efficient / less effective, they need more and more managers to "manage" that inefficiency. This kicks off a wicked cycle, because they'll self-identify with managing a problem ... which reinforces it.](https://twitter.com/johncutlefish/status/1472669773410410504)
 	- [Management in large, dysfunctional companies is a game about promising to ship things to people further up your chain](https://ludic.mataroa.blog/blog/brainwash-an-executive-today). People are broadly incentivized to say that everything has shipped no matter what has happened. Organizations select for people who support convenient narratives and can maintain positive messaging regardless of reality.
-	- It might be interesting to cap the core team size at N people (e.g: 15). Focus on solving one problem, and do it well.
+	- It might be interesting to cap the core team size at N people (e.g., 15). Focus on solving one problem, and do it well.
 	- Managers that operate effectively at a high abstraction level, and still be accurate and efficient, must possess a deeply rooted understanding of the lower parts of that technological stack.
 - [When you scale, you automate. This is good and bad. It's nice to be able to get a refund automatically when an item is missing from your order. It's frustrating trying to figure out the right incantation to trick a chatbot into connecting you to a human. If you can afford it, don't scale past the number of users you can excellently serve. Don't scale to a point where you can't excellently polish your software.](https://samwho.dev/blog/scale-is-poison/)
 - [The art of org design is essentially effective iteration towards form-context fit. You need four sub-skills to do effective iteration](https://commoncog.com/blog/org-design-skill/). To get good at org design, you need to build more accurate models of the people in your org, learn how they respond to [[incentives]], and build enough power and credibility to get your org changes to take place.
@@ -90,7 +90,7 @@
 	- Poorly designed incentive systems that punish mistakes but don't reward success.
 	- Loose coupling between [[systems]]/[[processes]] and desired outcomes.
 - Being right is not sufficient to propel organizational change. The hard problem of a business is effecting change, and the bigger the organization, the harder it is to effect that change.
-- Don't spend time convincing others but removing blockers for them to convice themselves. This works with Marketing too.
+- Don't spend time convincing others but removing blockers for them to convince themselves. This works with Marketing too.
 
 ## Resources
 

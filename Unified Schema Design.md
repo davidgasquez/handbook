@@ -7,7 +7,7 @@
 - The core tables are:
 	- `entities`: Contains the entities that are being tracked. For example, Spain, Madrid, etc.
 		- Should be something like `province_index` or `weather_station_index` to be able to join with the timeseries.
-		- This table contains permanent characteristics describing an entity. E.g: for Provinces, the name, the region.
+		- This table contains permanent characteristics describing an entity. E.g., for Provinces, the name, the region.
 		- Each row represents a distinct entity. The table is wide, in that immutable characteristics are expressed in their own fields.
 	- `attributes`: Attributes are descriptors of a timeseries. An attribute is the equivalent of a characteristic except for the abstract timeseries rather than the concrete entity.
 		- Columns:
@@ -17,7 +17,7 @@
 			- `unit`: Unit of the attribute
 			- `source`: Source of the attribute
 			- `frequency`: Frequency of the attribute (daily, monthly, etc.)
-			- `measurement_type`: Type of measurement (e.g. nominal, ordinal, interval, ratio, percentage)
+			- `measurement_type`: Type of measurement (e.g., nominal, ordinal, interval, ratio, percentage)
 			- Metadata columns:
 				- `category`: Category of the attribute
 				- `namespace`: Namespace of the attribute
